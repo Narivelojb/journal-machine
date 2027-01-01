@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-01-98"><script>
+<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-01-100"><script>
 (function(){
- var V="2027-01-01-98";
+ var V="2027-01-01-100";
  try{
   if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){});
   if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})}).catch(function(){});
@@ -1314,10 +1314,15 @@ var P='baltic',DOC='baltic',OUTER=true,installed=false,busy=false,started=false,
 ['baltic_gist_id','baltic_github_token','gist_id','gist_token','releve_gist_id','releve_github_token','stock_gist_id','stock_github_token'].forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});
 function pillF(txt,col){try{if(DOC!=='baltic'){var d=document.getElementById('syncDiag');if(!d){d=document.createElement('div');d.id='syncDiag';d.style.cssText='position:fixed;left:8px;top:8px;z-index:99999;background:#111;color:#fff;padding:6px 10px;border-radius:8px;font-size:12px';document.body.appendChild(d)}d.textContent=DOC+' : '+txt;try{if(window.parent&&window.parent!==window){var pd=window.parent.document.getElementById('syncDiagParent');if(!pd){pd=window.parent.document.createElement('div');pd.id='syncDiagParent';pd.style.cssText='position:fixed;left:8px;bottom:8px;z-index:99999;background:#7c2d12;color:#fff;padding:6px 10px;border-radius:8px;font-size:12px';window.parent.document.body.appendChild(pd)}pd.textContent=DOC+' : '+txt}}catch(e2){}}if(window.__pill)window.__pill(txt,col);else if(typeof pill==='function')pill(txt,col);}catch(e){}}
 function hash(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return String(h)+':'+s.length}
-function localData(){return DOC==='baltic'?D:collect()}
+function localData(){if(DOC==='baltic'){try{D.__stock=JSON.parse(localStorage.getItem('stock_manager_v1')||'null');D.__settings=JSON.parse(localStorage.getItem('baltic_settings')||'null')}catch(e){}return D}return collect()}
 function applyF(remote){
  if(typeof applyRemote==='function')return applyRemote(remote);
  if(remote.data&&typeof remote.data==='object'){Object.keys(D).forEach(function(k){delete D[k]});for(var k in remote.data)D[k]=remote.data[k]}
+ try{if(D.__stock){var loc=null;try{loc=JSON.parse(localStorage.getItem('stock_manager_v1')||'null')}catch(e){}
+  if(loc&&loc.articles){['stores','articles','moves','transfers'].forEach(function(k){var seen={};(D.__stock[k]||[]).forEach(function(x){seen[x.id]=1});(loc[k]||[]).forEach(function(x){if(!seen[x.id]){D.__stock[k]=D.__stock[k]||[];D.__stock[k].push(x)}})})}
+  localStorage.setItem('stock_manager_v1',JSON.stringify(D.__stock));
+  var fr=document.getElementById('stockFrame');if(fr&&fr.contentWindow&&fr.contentWindow.db){fr.contentWindow.db=D.__stock;try{fr.contentWindow.renderAll()}catch(e){}}}}catch(e){}
+ try{if(D.__settings)localStorage.setItem('baltic_settings',JSON.stringify(D.__settings))}catch(e){}
  localStorage.setItem('baltic_v4',JSON.stringify(D));
  localStorage.setItem('baltic_backup',JSON.stringify(D));
  localStorage.setItem('baltic_updatedAt',String(remote.updatedAt||0));
@@ -1962,5 +1967,5 @@ setInterval(function(){fixDoc(document);document.querySelectorAll('iframe').forE
  document.querySelectorAll('span,div').forEach(function(e){if(e.children.length===0&&/^v\d+$/.test((e.textContent||'').trim()))e.style.display='none'});
  document.querySelectorAll('button').forEach(function(b){var tx=(b.textContent||'').trim();if(tx.indexOf('Verrouiller')>=0){b.textContent='🔒';b.title='Verrouiller';b.style.setProperty('padding','1px 5px','important');b.style.setProperty('font-size','11px','important');b.style.setProperty('width','auto','important');b.style.setProperty('border-radius','6px','important')}});
  var p=document.getElementById('syncPill');if(p){var tx=p.textContent;var col='#22c55e';if(tx.indexOf('Hors ligne')>=0||tx.indexOf('Erreur')>=0)col='#ef4444';else if(tx.indexOf('Connexion')>=0||tx.indexOf('connecté')>=0)col='#f59e0b';p.textContent='';p.title='Synchro n°'+(localStorage.getItem('baltic_baseRev')||'0');p.style.setProperty('width','10px','important');p.style.setProperty('height','10px','important');p.style.setProperty('min-width','10px','important');p.style.setProperty('padding','0','important');p.style.setProperty('border-radius','50%','important');p.style.setProperty('background',col,'important');p.style.setProperty('font-size','0','important')}
-},500)})();</script></body>
+},500)})();</script><script>(function(){var last=localStorage.getItem('stock_manager_v1');setInterval(function(){var cur=localStorage.getItem('stock_manager_v1');if(cur!==last){last=cur;if(window.__queueSyncBaltic)window.__queueSyncBaltic()}},1000)})();</script></body>
 </html>
