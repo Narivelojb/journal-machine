@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-128"><script>
+<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-130"><script>
 (function(){
- var V="2027-01-02-128";
+ var V="2027-01-02-130";
  try{
   if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){});
   if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})}).catch(function(){});
@@ -86,7 +86,7 @@ setMode(localStorage.getItem(KEY)?'unlock':'create');
 <header><div class="head"><div style="display:flex;gap:12px;align-items:center"><svg width="52" height="52" style="flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="#0b2e4f"/><rect x="24" y="24" width="15" height="13" fill="#e67e22"/><rect x="41" y="24" width="15" height="13" fill="#ffcc00"/><rect x="58" y="24" width="15" height="13" fill="#e74c3c"/><rect x="32" y="39" width="15" height="13" fill="#ffffff"/><rect x="49" y="39" width="15" height="13" fill="#4db8ff"/><path d="M12 56 L88 56 L78 74 L24 74 Z" fill="#ffffff"/><path d="M8 84 Q20 76 32 84 T56 84 T80 84 T96 84" fill="none" stroke="#4db8ff" stroke-width="5" stroke-linecap="round"/></svg><div><h1>JOURNAL MACHINE</h1><h1><span id="shipTitle">M/V BALTIC TRADER</span> <button class="ib" style="font-size:14px;padding:2px 4px" title="Nom du navire" onclick="renameShip()">✏️</button></h1></div></div><div style="text-align:right"><div id="clock"></div><span id="syncPill" title="Synchronisation" style="display:inline-block;background:#f59e0b;color:#fff;padding:3px 9px;border-radius:20px;font-size:11px;font-weight:800;vertical-align:middle;margin-right:6px;cursor:pointer">● Connexion…</span><button id="pinLockBtn" title="Verrouiller" style="display:none;vertical-align:middle;margin-right:6px;background:#0b2e4f;color:#fff;font-size:16px;padding:8px 12px;border:1px solid #fff;border-radius:8px;cursor:pointer">🔒</button><button id="journalLockBtn" title="Verrouiller le journal" onclick="document.getElementById('vaultLock').click()" style="vertical-align:middle;margin-right:6px;background:#dc2626;color:#fff;font-size:14px;font-weight:700;padding:8px 12px;border:1px solid #fff;border-radius:8px;cursor:pointer">🔒 Verrouiller</button><span style="font-size:11px;color:#fff;vertical-align:middle">v97</span><button id="pinChangeBtn" title="Changer le code" style="display:none;vertical-align:middle;margin-right:6px;background:#0b2e4f;color:#fff;font-size:13px;padding:10px 10px;border:1px solid #fff;border-radius:8px;cursor:pointer">Changer code</button><button class="ib" id="themeBtn" style="font-size:14px;padding:2px 4px;margin-top:4px" title="Thème" onclick="toggleTheme()">🌙</button></div></div></header>
 <nav><button data-t="dash" class="on">Tableau de bord</button><button data-t="voy">Voyage</button><button data-t="releve2">Relevé</button><button data-t="mach">HORO+PMS</button><button data-t="gas">ROB (Rest On Board)</button><button data-t="trav">Escale</button><button data-t="stock2">STOCK</button><button data-t="parametre">Paramètre</button></nav>
 <main><section id="dash"></section><section id="mach" class="hidden"></section><section id="voy" class="hidden"></section><section id="releve2" class="hidden"><div style="display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;padding:6px 0"><button type="button" class="relmenu" data-rel="quart" onclick="relGo('quart')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Quart en cours</button><button type="button" class="relmenu" data-rel="rel" onclick="relGo('rel')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Relevé</button><button type="button" class="relmenu" data-rel="chef" onclick="relGo('chef')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Chef mécanicien</button><button type="button" class="relmenu" data-rel="hist" onclick="relGo('hist')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Historique</button></div><div id="rel-quart" class="relpanel"><div class="card"></div></div><div id="rel-tech" class="relpanel hidden"><div class="card"></div></div><div id="rel-rel" class="relpanel hidden"><div class="card"></div></div><div id="rel-chef" class="relpanel hidden"><div class="card"></div></div><div id="rel-hist" class="relpanel hidden"><div class="card"></div></div></section><script>
-function relState(){if(!Array.isArray(D.rel2)||!D.rel2[0])D.rel2=[{actif:false,debut:'',fin:'',tech:'',techs:[],hist:[]}];let s=D.rel2[0];s.techs=s.techs||[];s.hist=s.hist||[];s.plan=s.plan||[];s.params=s.params||[];s.equipements=s.equipements||[];s.parametres=s.parametres||[];s.assoc=s.assoc||{};s.valeurs=s.valeurs||{};s.chefCode=s.chefCode||'1234';if(!s.equipements.length&&s.params.length){s.params.forEach(e=>{s.equipements.push(e.equip);s.assoc[e.equip]=(e.parametres||[]).slice();(e.parametres||[]).forEach(p=>{if(s.parametres.indexOf(p)<0)s.parametres.push(p)})})}return s}
+function relState(){if(typeof D==='undefined'||!D)return{actif:false,debut:'',fin:'',tech:'',techs:[],hist:[],plan:[],params:[],equipements:[],parametres:[],assoc:{},valeurs:{},chefCode:'1234'};if(!Array.isArray(D.rel2)||!D.rel2[0])D.rel2=[{actif:false,debut:'',fin:'',tech:'',techs:[],hist:[]}];let s=D.rel2[0];s.techs=s.techs||[];s.hist=s.hist||[];s.plan=s.plan||[];s.params=s.params||[];s.equipements=s.equipements||[];s.parametres=s.parametres||[];s.assoc=s.assoc||{};s.valeurs=s.valeurs||{};s.chefCode=s.chefCode||'1234';if(!s.equipements.length&&s.params.length){s.params.forEach(e=>{s.equipements.push(e.equip);s.assoc[e.equip]=(e.parametres||[]).slice();(e.parametres||[]).forEach(p=>{if(s.parametres.indexOf(p)<0)s.parametres.push(p)})})}return s}
 function relHeure(iso){if(!iso)return '—';let d=new Date(iso);return d.toLocaleDateString('fr-FR')+' '+d.toLocaleTimeString('fr-FR')}
 function relEsc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function relPlanNow(){let s=relState(),n=new Date(),cur=n.getHours()*60+n.getMinutes();
@@ -1271,7 +1271,12 @@ window.stock2HistSave=function(){var s=S();var m=s.moves[histEdit];if(!m)return;
  var nm={date:val('h_date').replace('T',' '),type:val('h_type'),eq:val('h_eq'),piece:val('h_piece'),marque:val('h_marque'),ref:val('h_ref'),qte:Number(val('h_qte'))||0,unite:val('h_unite'),magasin:val('h_magasin'),empl:val('h_empl'),detail:m.detail||''};
  s.moves[histEdit]=nm;adjust(nm,1);histEdit=-1;
  if(window.save)save();stock2Render(true)};
-window.stock2HistDel=function(i){var s=S();if(!confirm('Supprimer cette ligne ?'))return;s.moves.splice(i,1);if(window.save)save();stock2Render(true)};
+window.stock2HistDel=function(i){var s=S();if(!confirm('Supprimer cette ligne ? La quantité du stock sera corrigée.'))return;
+ var m=s.moves[i];
+ if(m){var p=s.pieces.find(function(x){return x.eq===m.eq&&x.piece===m.piece&&x.marque===m.marque&&x.ref===m.ref});
+  if(p){if(m.type==='Entrée')p.qte=(Number(p.qte)||0)-(Number(m.qte)||0);
+         else if(m.type==='Sortie')p.qte=(Number(p.qte)||0)+(Number(m.qte)||0)}}
+ s.moves.splice(i,1);if(window.save)save();stock2Render(true)};
 window.stock2Tab=function(k){tab=k;query='';stock2Render(true)};
 window.stock2Search=function(v){query=v;stock2Render(true);var e=document.getElementById('st_search');if(e){e.focus();e.setSelectionRange(e.value.length,e.value.length)}};
 window.stock2Mag=function(v){magSel=v;stock2Render(true)};
@@ -1282,7 +1287,17 @@ window.stock2Render=function(force){
  var menus=[['dash','Tableau de bord'],['mouv','Entrée/Sortie'],['pieces','Pièces'],['magasin','Magasin'],['transfert','Transfert'],['hist','Historique']];
  var nav='<div class="stocknav">'+menus.map(function(m){return '<button type="button" class="stockmenu'+(tab===m[0]?' on':'')+'" onclick="stock2Tab(\''+m[0]+'\')">'+m[1]+'</button>'}).join('')+'</div>';
  var body='';
- if(tab==='dash'){
+ if(tab==='edit'){
+  body='<div class="card"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px">'
+  +'<label>Equipement<input id="st_eq" style="width:100%"></label><label>Pièce<input id="st_piece" style="width:100%"></label>'
+  +'<label>Marque<input id="st_marque" style="width:100%"></label><label>Référence<input id="st_ref" style="width:100%"></label>'
+  +'<label>Quantité<input id="st_qte" type="number" style="width:100%"></label>'
+  +'<label>Unité<select id="st_unite" style="width:100%"><option>PIECE</option><option>KG</option><option>LITRE</option></select></label>'
+  +'<label>Seuil<input id="st_seuil" type="number" style="width:100%"></label><label>PU<input id="st_pu" style="width:100%"></label>'
+  +'<label>Magasin<input id="st_magasin" style="width:100%"></label><label>Emplacement<input id="st_empl" style="width:100%"></label>'
+  +'</div><button class="add" onclick="stock2Save()">Enregistrer</button></div>';
+ }
+ else if(tab==='dash'){
   var agroups={};var aorder=[];
   s.pieces.forEach(function(p){if(!match(p))return;
    var k=[p.eq,p.piece,p.marque,p.ref,p.unite].join('|');
@@ -1382,7 +1397,7 @@ window.stock2Save=function(){var s=S();if(!s)return;var now=new Date();
  if(!p.piece){alert('Écris la pièce.');return}
  if(editIdx>=0){p.dateheure=s.pieces[editIdx].dateheure||p.dateheure;s.pieces[editIdx]=p}else s.pieces.push(p);
  editIdx=-1;tab='pieces';if(window.save)save();stock2Render(true)};
-window.stock2Edit=function(i){var s=S();var p=s.pieces[i];if(!p)return;editIdx=i;tab='param';stock2Render(true);
+window.stock2Edit=function(i){var s=S();var p=s.pieces[i];if(!p)return;editIdx=i;tab='edit';stock2Render(true);
  [['st_eq',p.eq],['st_piece',p.piece],['st_marque',p.marque],['st_ref',p.ref],['st_qte',p.qte],['st_unite',p.unite],['st_seuil',p.seuil],['st_pu',p.pu],['st_magasin',p.magasin],['st_empl',p.empl]].forEach(function(x){var e=document.getElementById(x[0]);if(e)e.value=x[1]==null?'':x[1]})};
 window.stock2Del=function(i){var s=S();if(!confirm('Supprimer cette pièce ?'))return;s.pieces.splice(i,1);editIdx=-1;if(window.save)save();stock2Render(true)};
 window.stock2Auto=function(prefix){
@@ -1413,7 +1428,7 @@ window.stock2DestList=function(){
 };
 window.stock2Type=function(v){document.querySelectorAll('.mv_entree').forEach(function(e){e.style.display=(v==='Sortie')?'none':''});var l=document.getElementById('mv_tiers_label');if(l)l.textContent=(v==='Sortie')?'Destinataire':'Fournisseur'};
 window.stock2Move=function(){var s=S();if(!s)return;var type=val('mv_type'),q=Number(val('mv_qte'))||0;
- if(!val('mv_piece')||!q){alert('Remplis la pièce et la quantité.');return}
+ if(!val('mv_piece')||!(q>0)){alert('Remplis la pièce et une quantité positive.');return}
  var dh=val('mv_date').replace('T',' ');
  var p=s.pieces.find(function(x){return x.eq===val('mv_eq')&&x.piece===val('mv_piece')&&x.marque===val('mv_marque')&&x.ref===val('mv_ref')&&(type==='Sortie'||(x.magasin===val('mv_magasin')&&x.empl===val('mv_empl')))});
  if(type==='Entrée'){
@@ -1421,8 +1436,12 @@ window.stock2Move=function(){var s=S();if(!s)return;var type=val('mv_type'),q=Nu
   else s.pieces.push({dateheure:dh,eq:val('mv_eq'),piece:val('mv_piece'),marque:val('mv_marque'),ref:val('mv_ref'),qte:q,unite:val('mv_unite'),seuil:Number(val('mv_seuil'))||0,pu:val('mv_pu'),magasin:val('mv_magasin'),empl:val('mv_empl')});
   if(val('mv_magasin')&&s.magasins.indexOf(val('mv_magasin'))<0)s.magasins.push(val('mv_magasin'));
  }else{
-  if(!p){alert('Pièce introuvable dans le stock.');return}
-  p.qte=(Number(p.qte)||0)-q;
+  var all=s.pieces.filter(function(x){return x.eq===val('mv_eq')&&x.piece===val('mv_piece')&&x.marque===val('mv_marque')&&x.ref===val('mv_ref')});
+  var tot=all.reduce(function(a,x){return a+(Number(x.qte)||0)},0);
+  if(!all.length){alert('Pièce introuvable dans le stock.');return}
+  if(q>tot){alert('Quantité supérieure au stock : il reste '+tot+'.');return}
+  var reste=q;all.forEach(function(x){var take=Math.min(reste,Number(x.qte)||0);x.qte=(Number(x.qte)||0)-take;reste-=take});
+  p=all[0];
  }
  s.moves.push({date:dh,type:type,eq:val('mv_eq'),piece:val('mv_piece'),marque:val('mv_marque'),ref:val('mv_ref'),qte:q,unite:val('mv_unite'),magasin:(type==='Entrée'?val('mv_magasin'):(p?p.magasin:'')),empl:(type==='Entrée'?val('mv_empl'):(p?p.empl:'')),detail:val('mv_tiers')});
  query='';if(window.save)save();tab='pieces';stock2Render(true)};
@@ -1432,7 +1451,17 @@ window.stock2Transfer=function(){var s=S();if(!s)return;
  if(!found.length){alert("Pièce introuvable dans le magasin d'origine.");return}
  if(val('tr_dest')&&s.magasins.indexOf(val('tr_dest'))<0)s.magasins.push(val('tr_dest'));
  var tq=Number(val('tr_qte'))||0;
- found.forEach(function(p){
+ var ttot=found.reduce(function(a,x){return a+(Number(x.qte)||0)},0);
+ if(!(tq>0)){alert('Écris la quantité à transférer.');return}
+ if(tq>ttot){alert("Quantité supérieure au stock du magasin d'origine : il reste "+ttot+'.');return}
+ if(!val('tr_dest')){alert('Choisis le magasin destination.');return}
+ if(val('tr_dest')===val('tr_origine')){alert("La destination doit être différente de l'origine.");return}
+ var treste=tq;
+ found.forEach(function(p){ if(treste<=0)return; var take=Math.min(treste,Number(p.qte)||0); treste-=take;
+  if(take<(Number(p.qte)||0)){p.qte-=take;var np=Object.assign({},p,{qte:take,magasin:val('tr_dest'),dateheure:dh});s.pieces.push(np)}
+  else{p.magasin=val('tr_dest');p.dateheure=dh}
+ });
+ if(false)found.forEach(function(p){
   if(tq>0&&tq<(Number(p.qte)||0)){p.qte-=tq;var np=Object.assign({},p,{qte:tq,magasin:val('tr_dest'),dateheure:dh});s.pieces.push(np)}
   else{p.magasin=val('tr_dest');p.dateheure=dh}
  });
@@ -1440,8 +1469,8 @@ window.stock2Transfer=function(){var s=S();if(!s)return;
  if(window.save)save();tab='magasin';magSel=val('tr_dest');stock2Render(true)};
 var b=document.querySelector('nav button[data-t="stock2"]');if(b)b.onclick=function(){if(window.goTab)goTab('stock2');stock2Render(true)};
 var lastSig='';
-setInterval(function(){if(tab==='mouv'||tab==='transfert')return;
- var sig='';try{sig=JSON.stringify(D.stock2||{})+'|'+tab+'|'+query+'|'+magSel+'|'+histType+'|'+histEdit}catch(e){}
+setInterval(function(){if(tab==='mouv'||tab==='transfert'||tab==='edit')return;
+ var sig='';try{sig=JSON.stringify(D.stock2||{})+'|'+(document.getElementById('stock2')&&document.getElementById('stock2').classList.contains('hidden'))+'|'+tab+'|'+query+'|'+magSel+'|'+histType+'|'+histEdit}catch(e){}
  if(sig===lastSig)return;lastSig=sig;stock2Render(false)},800);
 })();
 </script><style>
