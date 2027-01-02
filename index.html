@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-130"><script>
+<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-131"><script>
 (function(){
- var V="2027-01-02-130";
+ var V="2027-01-02-131";
  try{
   if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){});
   if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})}).catch(function(){});
@@ -1313,15 +1313,15 @@ window.stock2Render=function(force){
   var groups={};var order=[];
   s.pieces.forEach(function(p,i){if(!match(p))return;
    var k=[p.eq,p.piece,p.marque,p.ref,p.unite,p.pu].join('|');
-   if(!groups[k]){groups[k]={p:p,i:i,qte:0,detail:[]};order.push(k)}
+   if(!groups[k]){groups[k]={p:p,i:i,qte:0,detail:[],mags:[]};order.push(k)}
    groups[k].qte+=Number(p.qte)||0;
-   groups[k].detail.push(p.magasin+(p.empl?' / '+p.empl:'')+' : '+(Number(p.qte)||0));
+   groups[k].detail.push(p.magasin+(p.empl?' / '+p.empl:'')+' : '+(Number(p.qte)||0));if(groups[k].mags.indexOf(p.magasin)<0)groups[k].mags.push(p.magasin);
   });
   order.sort(function(a,b){return (groups[a].p.eq+' '+groups[a].p.piece).localeCompare(groups[b].p.eq+' '+groups[b].p.piece)});
   var lastEq=null;
   var rows=order.map(function(k){var g=groups[k],p=g.p;
    var eqShow=(p.eq===lastEq)?'':clk(p.eq);lastEq=p.eq;
-   return '<tr><td>'+esc(p.dateheure)+'</td><td>'+eqShow+'</td><td>'+esc(p.piece)+'</td><td>'+clk(p.marque)+'</td><td>'+clk(p.ref)+'</td><td><b>'+g.qte+'</b></td><td>'+esc(p.unite)+'</td><td>'+esc(p.pu)+'</td><td>'+g.detail.map(esc).join('<br>')+'</td><td>'+esc(p.empl)+'</td><td>'+icons(g.i)+'</td></tr>'}).join('');
+   return '<tr><td>'+esc(p.dateheure)+'</td><td>'+eqShow+'</td><td>'+esc(p.piece)+'</td><td>'+clk(p.marque)+'</td><td>'+clk(p.ref)+'</td><td><b>'+g.qte+'</b></td><td>'+esc(p.unite)+'</td><td>'+esc(p.pu)+'</td><td>'+(g.mags&&g.mags.length>1?g.detail.map(esc).join('<br>'):esc(p.magasin))+'</td><td>'+esc(p.empl)+'</td><td>'+icons(g.i)+'</td></tr>'}).join('');
   body='<div class="card"><input id="st_search" placeholder="Recherche" value="'+esc(query)+'" oninput="stock2Search(this.value)" style="width:100%">'
   +'<table style="width:100%"><tr><th>Date et heure</th><th>Equipement</th><th>Pièce</th><th>Marque</th><th>Référence</th><th>Quantité</th><th>Unité</th><th>PU</th><th>Magasin</th><th>Emplacement</th><th>Action</th></tr>'+rows+'</table></div>';
  }else if(tab==='magasin'){
