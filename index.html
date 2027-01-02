@@ -1,6 +1,13 @@
-<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-144"><script>
+<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-182"><script>
+window.mgNow=function(){return new Date()};
+window.mgWall=function(v){var s=String(v||'').trim(),m,d;
+ if(/Z$|[+-]\d{2}:?\d{2}$/.test(s))return new Date(s);
+ if(m=s.match(/^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})(?::(\d{2}))?/))return new Date(+m[1],+m[2]-1,+m[3],+m[4],+m[5],+(m[6]||0));
+ if(m=s.match(/^(\d{2})\/(\d{2})\/(\d{4})[ ]?(\d{2})?:?(\d{2})?/))return new Date(+m[3],+m[2]-1,+m[1],+(m[4]||0),+(m[5]||0));
+ if(m=s.match(/^(\d{4})-(\d{2})-(\d{2})$/))return new Date(+m[1],+m[2]-1,+m[3]);
+ return new Date(s)};
 (function(){
- var V="2027-01-02-144";
+ var V="2027-01-02-182";
  try{
   if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){});
   if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})}).catch(function(){});
@@ -50,7 +57,7 @@ body.dark .conv{background:#002b1a;color:#aaffcc;border-color:#0e8a5f}
 body.dark .vert{background:#123f24;color:#bfffcf}body.dark .orange{background:#4a2c00;color:#ffe1a8}body.dark .rouge{background:#4a0f0f;color:#ffb3b3}
 body.dark .bar{background:#333}body.dark h1,body.dark h2,body.dark label,body.dark p{color:#fff}body.dark .card h2{background:#111}
 .combo{position:relative;display:flex}.combo input{flex:1;border-radius:10px 0 0 10px}.cbtn{width:44px;border:1px solid #333;background:#222;color:#fff;font-size:18px;border-radius:0 10px 10px 0;cursor:pointer}.clist{position:absolute;top:100%;left:0;right:0;max-height:220px;overflow:auto;background:#111;border:1px solid #444;border-radius:0 0 10px 10px;z-index:50}.clist div{padding:11px 10px;border-bottom:1px solid #333;cursor:pointer}.clist div:active{background:#2a6}.ib{font-size:18px;padding:5px 10px;border-radius:10px;cursor:pointer;border:none;background:transparent}.delbtn{background:transparent;border:none;padding:4px 8px;cursor:pointer}.delbtn svg{display:block;width:16px;height:16px}td{white-space:pre-line}
-body.dark .card h2{background:transparent!important;color:#fff}input[type="date"],input[type="time"]{color-scheme:dark;background:#102f4d!important;color:#fff!important}input[type="date"]::-webkit-calendar-picker-indicator,input[type="time"]::-webkit-calendar-picker-indicator{opacity:1!important;filter:invert(16%) sepia(98%) saturate(7400%) hue-rotate(356deg) brightness(96%) contrast(112%)!important;cursor:pointer}</style><style>header,.header,#header,nav,.nav,#titrePMS,h1,h2,.title,.titre,[class*="header"],[class*="title"],[id*="header"],[id*="title"]{position:static !important}</style><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0b2e4f"><meta name="mobile-web-app-capable" content="yes"></head><body>
+body.dark .card h2{background:transparent!important;color:#fff}input[type="date"],input[type="time"]{color-scheme:dark;background:#102f4d!important;color:#fff!important}input[type="date"]::-webkit-calendar-picker-indicator,input[type="time"]::-webkit-calendar-picker-indicator{opacity:1!important;filter:invert(16%) sepia(98%) saturate(7400%) hue-rotate(356deg) brightness(96%) contrast(112%)!important;cursor:pointer}</style><style>header,.header,#header,nav,.nav,#titrePMS,h1,h2,.title,.titre,[class*="header"],[class*="title"],[id*="header"],[id*="title"]{position:static !important}</style><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0b2e4f"><meta name="mobile-web-app-capable" content="yes"><style>html{scrollbar-gutter:stable}body{overflow-y:scroll}.stocknav{scrollbar-width:none}.stocknav::-webkit-scrollbar{display:none}</style></head><body>
 <div id="pinLock" style="position:fixed;inset:0;z-index:100000;background:#0b2e4f;color:#fff;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;padding:20px">
 <div style="width:min(340px,100%);text-align:center">
 <div style="font-size:44px">🔒</div>
@@ -86,22 +93,17 @@ setMode(localStorage.getItem(KEY)?'unlock':'create');
 <header><div class="head"><div style="display:flex;gap:12px;align-items:center"><svg width="52" height="52" style="flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="#0b2e4f"/><rect x="24" y="24" width="15" height="13" fill="#e67e22"/><rect x="41" y="24" width="15" height="13" fill="#ffcc00"/><rect x="58" y="24" width="15" height="13" fill="#e74c3c"/><rect x="32" y="39" width="15" height="13" fill="#ffffff"/><rect x="49" y="39" width="15" height="13" fill="#4db8ff"/><path d="M12 56 L88 56 L78 74 L24 74 Z" fill="#ffffff"/><path d="M8 84 Q20 76 32 84 T56 84 T80 84 T96 84" fill="none" stroke="#4db8ff" stroke-width="5" stroke-linecap="round"/></svg><div><h1>JOURNAL MACHINE</h1><h1><span id="shipTitle">M/V BALTIC TRADER</span> <button class="ib" style="font-size:14px;padding:2px 4px" title="Nom du navire" onclick="renameShip()">✏️</button></h1></div></div><div style="text-align:right"><div id="clock"></div><span id="syncPill" title="Synchronisation" style="display:inline-block;background:#f59e0b;color:#fff;padding:3px 9px;border-radius:20px;font-size:11px;font-weight:800;vertical-align:middle;margin-right:6px;cursor:pointer">● Connexion…</span><button id="pinLockBtn" title="Verrouiller" style="display:none;vertical-align:middle;margin-right:6px;background:#0b2e4f;color:#fff;font-size:16px;padding:8px 12px;border:1px solid #fff;border-radius:8px;cursor:pointer">🔒</button><button id="journalLockBtn" title="Verrouiller le journal" onclick="document.getElementById('vaultLock').click()" style="vertical-align:middle;margin-right:6px;background:#dc2626;color:#fff;font-size:14px;font-weight:700;padding:8px 12px;border:1px solid #fff;border-radius:8px;cursor:pointer">🔒 Verrouiller</button><span style="font-size:11px;color:#fff;vertical-align:middle">v97</span><button id="pinChangeBtn" title="Changer le code" style="display:none;vertical-align:middle;margin-right:6px;background:#0b2e4f;color:#fff;font-size:13px;padding:10px 10px;border:1px solid #fff;border-radius:8px;cursor:pointer">Changer code</button><button class="ib" id="themeBtn" style="font-size:14px;padding:2px 4px;margin-top:4px" title="Thème" onclick="toggleTheme()">🌙</button></div></div></header>
 <nav><button data-t="dash" class="on">Tableau de bord</button><button data-t="voy">Voyage</button><button data-t="releve2">Relevé</button><button data-t="mach">HORO+PMS</button><button data-t="gas">ROB (Rest On Board)</button><button data-t="trav">Escale</button><button data-t="stock2">STOCK</button><button data-t="parametre">Paramètre</button></nav>
 <main><section id="dash"></section><section id="mach" class="hidden"></section><section id="voy" class="hidden"></section><section id="releve2" class="hidden"><div style="display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;padding:6px 0"><button type="button" class="relmenu" data-rel="quart" onclick="relGo('quart')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Quart en cours</button><button type="button" class="relmenu" data-rel="rel" onclick="relGo('rel')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Relevé</button><button type="button" class="relmenu" data-rel="chef" onclick="relGo('chef')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Chef mécanicien</button><button type="button" class="relmenu" data-rel="hist" onclick="relGo('hist')" style="flex:0 0 auto;white-space:nowrap;padding:10px 14px">Historique</button></div><div id="rel-quart" class="relpanel"><div class="card"></div></div><div id="rel-tech" class="relpanel hidden"><div class="card"></div></div><div id="rel-rel" class="relpanel hidden"><div class="card"></div></div><div id="rel-chef" class="relpanel hidden"><div class="card"></div></div><div id="rel-hist" class="relpanel hidden"><div class="card"></div></div></section><script>
-function relState(){if(typeof D==='undefined'||!D)return{actif:false,debut:'',fin:'',tech:'',techs:[],hist:[],plan:[],params:[],equipements:[],parametres:[],assoc:{},valeurs:{},chefCode:'1234'};if(!Array.isArray(D.rel2)||!D.rel2[0])D.rel2=[{actif:false,debut:'',fin:'',tech:'',techs:[],hist:[]}];let s=D.rel2[0];s.techs=s.techs||[];s.hist=s.hist||[];s.plan=s.plan||[];s.params=s.params||[];s.equipements=s.equipements||[];s.parametres=s.parametres||[];s.assoc=s.assoc||{};s.valeurs=s.valeurs||{};s.chefCode=s.chefCode||'1234';if(!s.equipements.length&&s.params.length){s.params.forEach(e=>{s.equipements.push(e.equip);s.assoc[e.equip]=(e.parametres||[]).slice();(e.parametres||[]).forEach(p=>{if(s.parametres.indexOf(p)<0)s.parametres.push(p)})})}return s}
-function fmtDH(v){if(!v)return '';let s=String(v).trim(),d=null,m;
- if(/Z$|[+-]\d{2}:?\d{2}$/.test(s))d=new Date(s);
- else if(m=s.match(/^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})/))d=new Date(+m[1],+m[2]-1,+m[3],+m[4],+m[5]);
- else if(m=s.match(/^(\d{2})\/(\d{2})\/(\d{4})[ ]?(\d{2})?:?(\d{2})?/))d=new Date(+m[3],+m[2]-1,+m[1],+(m[4]||0),+(m[5]||0));
- else d=new Date(s);
- if(!d||isNaN(d))return s;
+function relState(){if(typeof D==='undefined'||!D)return{actif:false,debut:'',fin:'',tech:'',techs:[],hist:[],plan:[],params:[],equipements:[],parametres:[],assoc:{},valeurs:{},chefCode:'1234'};if(!Array.isArray(D.rel2)||!D.rel2[0])D.rel2=[{actif:false,debut:'',fin:'',tech:'',techs:[],hist:[]}];let s=D.rel2[0];s.techs=s.techs||[];s.hist=s.hist||[];s.plan=s.plan||[];s.params=s.params||[];s.equipements=s.equipements||[];s.parametres=s.parametres||[];s.assoc=s.assoc||{};s.valeurs=s.valeurs||{};s.unites=s.unites||{};s.chefCode=s.chefCode||'1234';try{let _h=[...new Set((D.mach||[]).map(x=>String(x.n||'').trim()).filter(Boolean))];if(_h.length)s.equipements=_h}catch(e){}if(!Array.isArray(s.relActifs)){let _c=s.equipements.filter(e=>(s.assoc[e]||[]).length);s.relActifs=_c.length?_c:s.equipements.slice()}if(!s.equipements.length&&s.params.length){s.params.forEach(e=>{s.equipements.push(e.equip);s.assoc[e.equip]=(e.parametres||[]).slice();(e.parametres||[]).forEach(p=>{if(s.parametres.indexOf(p)<0)s.parametres.push(p)})})}return s}
+function fmtDH(v){if(!v)return '';let d=mgWall(v);if(!d||isNaN(d))return String(v);
  let j=['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'],mo=['Jan','Fév','Mar','Avr','Mai','Jun','Jul','Aoû','Sep','Oct','Nov','Déc'];
  return j[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+' '+mo[d.getMonth()]+' '+String(d.getFullYear()).slice(2)+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
 function fmtDOnly(v){return fmtDH(v).slice(0,13)}
-function nowStamp(){let n=new Date();return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')+' '+String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0')}
+function nowStamp(){let n=mgNow();return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')+' '+String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0')}
 function fmtLocal(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+':'+String(d.getSeconds()).padStart(2,'0')}
-function nowLocal(){return fmtLocal(new Date())}
+function nowLocal(){return fmtLocal(mgNow())}
 function relHeure(iso){if(!iso)return '—';return fmtDH(iso)}
 function relEsc(x){return String(x==null?'':x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-function relPlanNow(){let s=relState(),n=new Date(),cur=n.getHours()*60+n.getMinutes();
+function relPlanNow(){let s=relState(),n=mgNow(),cur=n.getHours()*60+n.getMinutes();
  for(let p of s.plan){for(let q of [[p.debut,p.fin],[p.debut2,p.fin2]]){if(!q[0]||!q[1])continue;let a=q[0].split(':'),b=q[1].split(':');let d=+a[0]*60+ +a[1],f=+b[0]*60+ +b[1];
   if(d<=f?(cur>=d&&cur<f):(cur>=d||cur<f))return {nom:p.nom,debut:q[0],fin:q[1]}}}
  return null}
@@ -117,14 +119,15 @@ function relParamGo(k){relParamTab=k;['equipements','parametres'].forEach(x=>{le
 function relEquipAdd(){let nom=document.getElementById('relEquipNom').value.trim();if(!nom){alert("Nom de l'equipement");return}let s=relState();if(s.equipements.indexOf(nom)<0)s.equipements.push(nom);save();relRender()}
 function relEquipEdit(i){let s=relState(),ancien=s.equipements[i];let nom=prompt("Modifier l'équipement",ancien);if(nom===null)return;nom=nom.trim();if(!nom||nom===ancien)return;if(s.equipements.indexOf(nom)>=0){alert('Cet équipement existe déjà');return}s.equipements[i]=nom;if(s.assoc[ancien]){s.assoc[nom]=s.assoc[ancien];delete s.assoc[ancien]}if(s.valeurs[ancien]){s.valeurs[nom]=s.valeurs[ancien];delete s.valeurs[ancien]}if(relAssocEquip===ancien)relAssocEquip=nom;if(relSelEquip===ancien)relSelEquip=nom;save();relRender()}
 function relEquipDel(i){let s=relState(),nom=s.equipements[i];s.equipements.splice(i,1);delete s.assoc[nom];if(relAssocEquip===nom)relAssocEquip='';save();relRender()}
-function relParamAdd(){let nom=document.getElementById('relParamNom').value.trim();if(!nom){alert('Nom du paramètre');return}let s=relState();if(s.parametres.indexOf(nom)<0)s.parametres.push(nom);save();relRender()}
-function relParamDel(i){let s=relState(),nom=s.parametres[i];s.parametres.splice(i,1);Object.keys(s.assoc).forEach(e=>{s.assoc[e]=s.assoc[e].filter(p=>p!==nom)});save();relRender()}
+function relParamAdd(){let nom=document.getElementById('relParamNom').value.trim();if(!nom){alert('Nom du paramètre');return}let un=document.getElementById('relParamUnite').value.trim();let s=relState();if(s.parametres.indexOf(nom)<0)s.parametres.push(nom);if(un)s.unites[nom]=un;else delete s.unites[nom];save();relRender()}
+function relParamDel(i){let s=relState(),nom=s.parametres[i];s.parametres.splice(i,1);delete s.unites[nom];Object.keys(s.assoc).forEach(e=>{s.assoc[e]=s.assoc[e].filter(p=>p!==nom)});save();relRender()}
+function relEquipActif(nom,on){let s=relState();if(!Array.isArray(s.relActifs))s.relActifs=[];if(on){if(s.relActifs.indexOf(nom)<0)s.relActifs.push(nom)}else s.relActifs=s.relActifs.filter(x=>x!==nom);save();relRender()}
 function relAssocChoix(nom){relAssocEquip=(relAssocEquip===nom?'':nom);relRender()}
 function relAssocCoche(equip,param,on){let s=relState();s.assoc[equip]=s.assoc[equip]||[];if(on){if(s.assoc[equip].indexOf(param)<0)s.assoc[equip].push(param)}else s.assoc[equip]=s.assoc[equip].filter(p=>p!==param);save()}
 function relPlanDel(i){let s=relState();s.plan.splice(i,1);save();relRender()}
 let relSelEquip='';
 function relEquipChoix(v){relSelEquip=v;relRender()}
-function relValeur(equip,param,v){let s=relState();s.valeurs[equip]=s.valeurs[equip]||{};s.valeurs[equip][param]=v;save()}
+function relValeur(equip,param,v){let s=relState();s.valeurs[equip]=s.valeurs[equip]||{};s.valeurs[equip][param]=v;try{localStorage.setItem(KEY,JSON.stringify(D));localStorage.setItem('baltic_backup',JSON.stringify(D))}catch(e){}try{relSig=JSON.stringify(D.rel2||[])}catch(e){}if(window.__queueSyncBaltic)window.__queueSyncBaltic()}
 function relRender(){
  let s=relState();
  let chef=document.getElementById('rel-chef');
@@ -144,15 +147,15 @@ function relRender(){
   +'<div id="rel-chef-parametres" class="hidden"><h3>Paramètres de relevé</h3>'
   +'<div style="display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;padding:6px 0"><button type="button" class="relparammenu" data-param="equipements" onclick="relParamGo(\'equipements\')" style="flex:0 0 auto;white-space:nowrap;padding:7px 12px">Equipements</button><button type="button" class="relparammenu" data-param="parametres" onclick="relParamGo(\'parametres\')" style="flex:0 0 auto;white-space:nowrap;padding:7px 12px">Paramètres à relever</button></div>'
   +'<div id="rel-param-equipements">'
-  +s.equipements.map((e,i)=>'<div style="padding:6px 4px;border-bottom:1px solid #888"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b style="font-size:14px;cursor:pointer" onclick="relAssocChoix(\''+relEsc(e).replace(/'/g,"\\'")+'\')">'+(relAssocEquip===e?'▾ ':'▸ ')+relEsc(e)+'</b><span style="display:flex;gap:4px"><button type="button" onclick="relEquipEdit('+i+')" title="Modifier" style="padding:2px 4px"><span style="font-size:11px;line-height:1">✏️</span></button><button type="button" onclick="relEquipDel('+i+')" title="Supprimer" style="padding:2px 4px;border:1px solid orange;background:transparent"><span style="font-size:11px;line-height:1">🗑️</span></button></span></div>'
+  +s.equipements.map((e,i)=>'<div style="padding:6px 4px;border-bottom:1px solid #888"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span style="display:flex;align-items:center;gap:8px"><input type="checkbox" title="Afficher dans la liste des équipements à relever" style="width:18px;height:18px" '+(((s.relActifs||[]).indexOf(e)>=0)?'checked':'')+' onchange="relEquipActif(\''+relEsc(e).replace(/'/g,"\\'")+'\',this.checked)"><b style="font-size:14px;cursor:pointer" onclick="relAssocChoix(\''+relEsc(e).replace(/'/g,"\\'")+'\')">'+(relAssocEquip===e?'▾ ':'▸ ')+relEsc(e)+'</b></span></div>'
     +(relAssocEquip===e?'<div style="padding:4px 4px 2px 14px"><p style="margin:4px 0">Coche les paramètres à relever pour <b>'+relEsc(e)+'</b> :</p>'
-      +(s.parametres.length?'<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">'+s.parametres.map(pp=>'<label style="display:flex;align-items:center;gap:6px;padding:4px;font-size:13px"><input type="checkbox" style="width:16px;height:16px" '+(((s.assoc[e]||[]).indexOf(pp)>=0)?'checked':'')+' onchange="relAssocCoche(\''+relEsc(e).replace(/'/g,"\\'")+'\',\''+relEsc(pp).replace(/'/g,"\\'")+'\',this.checked)"> '+relEsc(pp)+'</label>').join('')+'</div>':'<p>Aucun paramètre dans la liste. Ajoute-les dans Paramètres à relever.</p>')
+      +(s.parametres.length?'<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">'+s.parametres.map(pp=>'<label style="display:flex;align-items:center;gap:6px;padding:4px;font-size:13px"><input type="checkbox" style="width:16px;height:16px" '+(((s.assoc[e]||[]).indexOf(pp)>=0)?'checked':'')+' onchange="relAssocCoche(\''+relEsc(e).replace(/'/g,"\\'")+'\',\''+relEsc(pp).replace(/'/g,"\\'")+'\',this.checked)"> '+relEsc(pp)+((s.unites||{})[pp]?' '+relEsc(s.unites[pp]):'')+'</label>').join('')+'</div>':'<p>Aucun paramètre dans la liste. Ajoute-les dans Paramètres à relever.</p>')
       +'</div>':'')
     +'</div>').join('')
-  +'<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><input id="relEquipNom" placeholder="Equipement à relever" style="flex:1;min-width:160px;padding:7px"><button type="button" onclick="relEquipAdd()" style="padding:7px 12px">Ajouter l\'equipement</button></div></div>'
+    +'</div>'
   +'<div id="rel-param-parametres" class="hidden">'
-  +'<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">'+s.parametres.map((pp,i)=>'<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:6px 4px;border-bottom:1px solid #888"><span style="font-size:14px">'+relEsc(pp)+'</span><span style="display:flex;gap:4px"><button type="button" title="Déplacer avant" onclick="relParamMove('+i+',-1)" style="padding:2px 5px;font-size:11px">◀</button><button type="button" title="Déplacer après" onclick="relParamMove('+i+',1)" style="padding:2px 5px;font-size:11px">▶</button><button type="button" onclick="relParamDel('+i+')" title="Supprimer" style="padding:2px 4px;border:1px solid orange;background:transparent"><span style="font-size:11px;line-height:1">🗑️</span></button></span></div>').join('')+'</div>'
-  +'<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><input id="relParamNom" placeholder="Paramètre à relever" style="flex:1;min-width:160px;padding:7px"><button type="button" onclick="relParamAdd()" style="padding:7px 12px">Ajouter le paramètre</button></div></div></div></div>';
+  +'<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">'+s.parametres.map((pp,i)=>'<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:6px 4px;border-bottom:1px solid #888"><span title="Cliquer pour modifier" onclick="relParamEdit(this,'+i+')" style="font-size:14px;cursor:text">'+relEsc(pp)+((s.unites||{})[pp]?' '+relEsc(s.unites[pp]):'')+'</span><span style="display:flex;gap:4px"><button type="button" title="Déplacer avant" onclick="relParamMove('+i+',-1)" style="padding:2px 5px;font-size:11px">◀</button><button type="button" title="Déplacer après" onclick="relParamMove('+i+',1)" style="padding:2px 5px;font-size:11px">▶</button><button type="button" onclick="relParamDel('+i+')" title="Supprimer" style="padding:2px 4px;border:1px solid orange;background:transparent"><span style="font-size:11px;line-height:1">🗑️</span></button></span></div>').join('')+'</div>'
+  +'<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><input id="relParamNom" placeholder="Nom du paramètre" style="flex:1;min-width:160px;padding:7px"><input id="relParamUnite" placeholder="Unité" list="dl_rel_unites" style="width:90px;padding:7px"><datalist id="dl_rel_unites"><option value="°C"></option><option value="Bar"></option><option value="Psi"></option><option value="tr/mn"></option><option value="V"></option><option value="A"></option><option value="Hz"></option></datalist><button type="button" onclick="relParamAdd()" style="padding:7px 12px">Ajouter le paramètre</button></div></div></div></div>';
   relChefGo(relChefTab);relParamGo(relParamTab);
  }
  let tech=document.getElementById('rel-tech');
@@ -173,12 +176,12 @@ function relRender(){
   let params=relSelEquip?s.parametres.filter(pp=>(s.assoc[relSelEquip]||[]).indexOf(pp)>=0):[];
   rel.innerHTML='<div class="card">'
    +'<select onchange="relEquipChoix(this.value)" style="width:100%;padding:8px;font-size:15px"><option value="">Choisir un equipement...</option>'
-   +s.equipements.map(e=>'<option value="'+relEsc(e)+'"'+(e===relSelEquip?' selected':'')+'>'+relEsc(e)+'</option>').join('')
+   +s.equipements.filter(e=>!s.relActifs||s.relActifs.indexOf(e)>=0).map(e=>'<option value="'+relEsc(e)+'"'+(e===relSelEquip?' selected':'')+'>'+relEsc(e)+'</option>').join('')
    +'</select>'
    +(relSelEquip?'<h3 style="font-size:14px;margin:10px 0 4px">'+relEsc(relSelEquip)+'</h3>'
      +(params.length?'<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:4px 0">'
-       +params.map(pp=>'<div><div style="font-weight:700;font-size:13px;padding:3px 2px">'+relEsc(pp)+'</div><input value="'+relEsc((s.valeurs[relSelEquip]||{})[pp]||'')+'" onchange="relValeur(\''+relEsc(relSelEquip).replace(/'/g,"\\'")+'\',\''+relEsc(pp).replace(/'/g,"\\'")+'\',this.value)" style="width:100%;padding:7px;font-size:14px;box-sizing:border-box"></div>').join('')
-       +'</div>':'<p>Aucun paramètre coché pour cet equipement.</p>')
+       +params.map(pp=>'<div><div style="font-weight:700;font-size:13px;padding:3px 2px">'+relEsc(pp)+'</div><div style="position:relative"><input value="'+relEsc((s.valeurs[relSelEquip]||{})[pp]||'')+'" oninput="relValeur(\''+relEsc(relSelEquip).replace(/'/g,"\\'")+'\',\''+relEsc(pp).replace(/'/g,"\\'")+'\',this.value)" style="width:100%;padding:7px;padding-right:56px;font-size:14px;box-sizing:border-box">'+((s.unites||{})[pp]?'<span style="position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:13px;opacity:.75;pointer-events:none">'+relEsc(s.unites[pp])+'</span>':'')+'</div></div>').join('')
+       +'</div>'+(window.__readonly?'':'<button type="button" onclick="relEnregistrer()" style="width:100%;margin-top:10px;padding:10px;font-size:15px;font-weight:700;background:#1a7f37;color:#fff;border:0;border-radius:8px">Enregistrer</button>'):'<p>Aucun paramètre coché pour cet equipement.</p>')
      :'')
    +'</div>';
  }
@@ -186,26 +189,156 @@ function relRender(){
  if(q){
   let p=relPlanNow();
   if(!s.actif&&s.fin)q.innerHTML='<div class="card"><p style="font-size:14px;font-weight:800;background:orange;color:#fff;padding:7px 12px;border-radius:8px;display:inline-block">STAND BY</p>'+(s.tech?'<p><b>'+relEsc(s.tech)+'</b> : '+(s.techDebut?relHeure(s.techDebut):'—')+' → '+relHeure(s.fin)+'</p>':'')+'</div>';
-  else if(s.actif&&s.tech&&relTechFin(s)&&new Date()>=new Date(relTechFin(s)))q.innerHTML='<div class="card"><p>Quart de <b>'+relEsc(s.tech)+'</b> fini à <b>'+relHeure(relTechFin(s))+'</b>.</p>'+(p?'<p style="font-size:14px;font-weight:800;background:#c0392b;color:#fff;padding:7px 12px;border-radius:8px;display:inline-block">'+relEsc(p.nom.toUpperCase())+' TOUJOURS ABSENT</p><p style="font-size:15px">Quart de '+p.debut+' à '+p.fin+'</p><button type="button" onclick="relPresent(\''+relEsc(p.nom).replace(/'/g,"\\'")+'\',\''+p.fin+'\')" style="padding:9px 20px;font-size:15px;background:#1a7f37;color:#fff;border:0;border-radius:8px">Présent</button>':'<p>Aucun technicien prévu à cette heure.</p>')+'</div>';
+  else if(s.actif&&s.tech&&relTechFin(s)&&mgNow()>=new Date(relTechFin(s)))q.innerHTML='<div class="card"><p>Quart de <b>'+relEsc(s.tech)+'</b> fini à <b>'+relHeure(relTechFin(s))+'</b>.</p>'+(p?'<p style="font-size:14px;font-weight:800;background:#c0392b;color:#fff;padding:7px 12px;border-radius:8px;display:inline-block">'+relEsc(p.nom.toUpperCase())+' TOUJOURS ABSENT</p><p style="font-size:15px">Quart de '+p.debut+' à '+p.fin+'</p><button type="button" onclick="relPresent(\''+relEsc(p.nom).replace(/'/g,"\\'")+'\',\''+p.fin+'\')" style="padding:9px 20px;font-size:15px;background:#1a7f37;color:#fff;border:0;border-radius:8px">Présent</button>':'<p>Aucun technicien prévu à cette heure.</p>')+'</div>';
   else if(s.tech)q.innerHTML='<div class="card"><p style="font-size:14px;background:#1a7f37;color:#fff;font-weight:800;padding:7px 12px;border-radius:8px;display:inline-block">'+relEsc(s.tech.toUpperCase())+' EN SERVICE</p><p>Début du quart : <b>'+(s.techDebut?relHeure(s.techDebut):'—')+'</b></p><p>Fin du quart : <b>'+(relTechFin(s)?relHeure(relTechFin(s)):'—')+'</b></p><p>Temps restant avant la fin du quart : <b id="relReste">—</b></p>'+(s.techDebut?'':'<p>Heure du Présent non enregistrée pour ce quart, clique Présent :</p><button type="button" onclick="relPresent(\''+relEsc(s.tech).replace(/'/g,"\\'")+'\',\''+((relPlanNow()||{}).fin||'')+'\')" style="padding:9px 20px;font-size:15px;background:#1a7f37;color:#fff;border:0;border-radius:8px">Présent</button>')+'</div>';
   else if(s.actif&&p)q.innerHTML='<div class="card"><p style="font-size:14px;font-weight:800;background:#c0392b;color:#fff;padding:7px 12px;border-radius:8px;display:inline-block">'+relEsc(p.nom.toUpperCase())+' TOUJOURS ABSENT</p><p style="font-size:15px">Quart de '+p.debut+' à '+p.fin+'</p><button type="button" onclick="relPresent(\''+relEsc(p.nom).replace(/'/g,"\\'")+'\',\''+p.fin+'\')" style="padding:9px 20px;font-size:15px;background:#1a7f37;color:#fff;border:0;border-radius:8px">Présent</button></div>';
   else q.innerHTML='<div class="card"><p>'+(s.actif?'Aucun technicien prévu à cette heure.':'Aucun quart en cours.')+'</p></div>';
   relReste();
  }
  let h=document.getElementById('rel-hist');
- if(h)h.innerHTML='<div class="card">'+(s.hist.length?s.hist.slice().reverse().map(x=>'<div style="padding:6px 4px;border-bottom:1px solid #888"><b>'+relEsc(x.tech)+'</b><br>'+relHeure(x.debut)+' → '+relHeure(x.fin)+(x.date?'<br>Enregistré le '+relHeure(x.date):'')+(x.valeurs?Object.keys(x.valeurs).map(e=>'<div style="margin-top:6px"><b>'+relEsc(e)+'</b>'+Object.keys(x.valeurs[e]).map(pp=>'<br>'+relEsc(pp)+' : <b>'+relEsc(x.valeurs[e][pp])+'</b>').join('')+'</div>').join(''):'')+'</div>').join(''):'<p>Aucun quart terminé.</p>')+'</div>';
- if(h)h.innerHTML='<div class="card">'+(s.hist.length?s.hist.slice().reverse().map(x=>'<div style="padding:6px 4px;border-bottom:1px solid #888"><b>'+relEsc(x.tech)+'</b><br>'+relHeure(x.debut)+' → '+relHeure(x.fin)+'</div>').join(''):'<p>Aucun quart terminé.</p>')+'</div>';
+ if(h)h.innerHTML='<div class="card"><div style="display:flex;gap:8px;flex-wrap:wrap;padding:6px 0 10px">'
+ +'<button type="button" onclick="relHistSave()" style="padding:8px 14px;font-size:14px">Enregistrer l\'historique</button>'
+ +(window.__readonly?'':'<button type="button" onclick="relHistReset()" style="padding:8px 14px;font-size:14px;background:#c0392b;color:#fff;border:0;border-radius:8px">Réinitialiser</button>')
+ +'</div>'+relHistView(s)+'</div>';
 }
 function relCommencer(){let s=relState();s.actif=true;s.debut=nowLocal();s.fin='';s.tech='';s.techDebut='';s.techFin='';save();relRender()}
 function relArreter(){let s=relState();if(!s.actif)return;s.actif=false;s.fin=nowLocal();if(s.tech)s.hist.push({tech:s.tech,debut:s.techDebut||s.debut,fin:s.fin});save();relRender()}
-function relPresent(nom,finHeure){nom=String(nom||'').trim();if(!nom)return;let s=relState();if(!s.actif)return;s.tech=nom;s.techDebut=nowLocal();
- if(finHeure){let a=finHeure.split(':'),d=new Date();d.setHours(+a[0],+a[1],0,0);if(d<=new Date())d.setDate(d.getDate()+1);s.techFin=fmtLocal(d)}else s.techFin='';
+function relPresent(nom,finHeure){nom=String(nom||'').trim();if(!nom)return;let s=relState();if(!s.actif)return;s.tech=nom;s.techDebut=nowLocal();s.valeurs={};
+ if(finHeure){let a=finHeure.split(':'),d=mgNow();d.setHours(+a[0],+a[1],0,0);if(d<=mgNow())d.setDate(d.getDate()+1);s.techFin=fmtLocal(d)}else s.techFin='';
  if(s.techs.indexOf(nom)<0)s.techs.push(nom);save();relRender();relGo('quart')}
 function relTechFin(s){if(s.techFin)return s.techFin;let p=(s.plan||[]).filter(x=>x.nom===s.tech)[0];if(!p)return '';let debut=new Date(s.techDebut||s.debut||Date.now()),cands=[];
  [p.fin,p.fin2].forEach(f=>{if(!f)return;let a=f.split(':');for(let j=-1;j<=1;j++){let d=new Date(debut);d.setDate(d.getDate()+j);d.setHours(+a[0],+a[1],0,0);if(d>debut)cands.push(d)}});
  cands.sort((a,b)=>a-b);return cands.length?fmtLocal(cands[0]):''}
-function relSnapshot(){let s=relState();if(!s.actif||!s.tech)return;let fin=relTechFin(s);if(!fin)return;let cle=s.tech+'|'+fin;if(s.histSavedFor===cle)return;if(new Date(fin)-new Date()>5*60000)return;s.histSavedFor=cle;let vals={};Object.keys(s.valeurs||{}).forEach(e=>{let o={};Object.keys(s.valeurs[e]||{}).forEach(pp=>{if(String(s.valeurs[e][pp]).trim()!=='')o[pp]=s.valeurs[e][pp]});if(Object.keys(o).length)vals[e]=o});s.hist.push({tech:s.tech,debut:s.techDebut||'',fin:fin,date:nowLocal(),valeurs:vals});save()}
-function relReste(){relSnapshot();let s=relState(),el=document.getElementById('relReste'),fin=relTechFin(s);if(!el||!fin)return;let ms=new Date(fin)-new Date();if(ms<=0){if(!window._relFinVu){window._relFinVu=fin;relRender()}ms=0}else window._relFinVu='';let h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),sec=Math.floor(ms%60000/1000);el.textContent=h+'h '+String(m).padStart(2,'0')+'min '+String(sec).padStart(2,'0')+'s'}
+function relNum(v){let n=parseFloat(String(v).replace(',','.'));return isNaN(n)?null:n}
+function relSpark(s,equip,param,idx){let pts=[];s.hist.forEach((x,i)=>{let v=x.valeurs&&x.valeurs[equip]?x.valeurs[equip][param]:undefined;let n=relNum(v);if(n!==null)pts.push({i:i,n:n})});
+ if(pts.length<2)return '<span style="opacity:.5">—</span>';
+ let min=Math.min.apply(null,pts.map(p=>p.n)),max=Math.max.apply(null,pts.map(p=>p.n));if(max===min){max+=1;min-=1}
+ let W=90,H=26,xy=pts.map((p,k)=>[4+k*(W-8)/(pts.length-1),H-3-(p.n-min)*(H-6)/(max-min)]);
+ let line=xy.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
+ let cur=pts.findIndex(p=>p.i===idx),dot=cur>=0?'<circle cx="'+xy[cur][0].toFixed(1)+'" cy="'+xy[cur][1].toFixed(1)+'" r="3" fill="orange"/>':'';
+ return '<svg width="'+W+'" height="'+H+'" style="vertical-align:middle"><polyline points="'+line+'" fill="none" stroke="#4da3ff" stroke-width="2"/>'+dot+'</svg>'}
+function relHistTable(s,x,idx){if(!x.valeurs||!Object.keys(x.valeurs).length)return '';
+ return Object.keys(x.valeurs).map(e=>'<div style="margin-top:8px"><b>'+relEsc(e)+'</b>'
+ +'<table style="width:100%;border-collapse:collapse;margin-top:4px"><tr>'
+ +'<th style="text-align:left;padding:4px;border-bottom:1px solid #888">Paramètre</th>'
+ +'<th style="text-align:left;padding:4px;border-bottom:1px solid #888">Avant</th>'
+ +'<th style="text-align:left;padding:4px;border-bottom:1px solid #888">Ce quart</th>'
+ +'<th style="text-align:left;padding:4px;border-bottom:1px solid #888">Écart</th>'
+ +'<th style="text-align:left;padding:4px;border-bottom:1px solid #888">Graphe</th></tr>'
+ +Object.keys(x.valeurs[e]).map(pp=>{let cur=x.valeurs[e][pp],prev=null;
+   for(let i=idx-1;i>=0;i--){let v=s.hist[i].valeurs&&s.hist[i].valeurs[e]?s.hist[i].valeurs[e][pp]:undefined;if(v!==undefined&&String(v).trim()!==''){prev=v;break}}
+   let un=(s.unites||{})[pp]?' '+relEsc(s.unites[pp]):'',ec='—',a=relNum(prev),b=relNum(cur);
+   if(a!==null&&b!==null){let d=Math.round((b-a)*100)/100;ec=(d>0?'▲ +':d<0?'▼ ':'= ')+d}
+   return '<tr><td style="padding:4px;border-bottom:1px solid #555">'+relEsc(pp)+'</td>'
+   +'<td style="padding:4px;border-bottom:1px solid #555">'+(prev===null?'—':relEsc(prev)+un)+'</td>'
+   +'<td style="padding:4px;border-bottom:1px solid #555"><b>'+relEsc(cur)+un+'</b></td>'
+   +'<td style="padding:4px;border-bottom:1px solid #555">'+ec+'</td>'
+   +'<td style="padding:4px;border-bottom:1px solid #555">'+relSpark(s,e,pp,idx)+'</td></tr>'}).join('')
+ +'</table></div>').join('')}
+function relHistSave(){let s=relState();if(!s.hist.length){alert("Aucun historique à enregistrer");return}
+ let L=['HISTORIQUE DES RELEVÉS',''];
+ s.hist.forEach(x=>{L.push(x.absent?x.tech+' absent pendant son quart':x.tech);
+  L.push(relHeure(x.debut)+' -> '+relHeure(x.fin));
+  if(x.date)L.push('Enregistré le '+relHeure(x.date));
+  Object.keys(x.valeurs||{}).forEach(e=>{L.push(e);
+   Object.keys(x.valeurs[e]).forEach(pp=>L.push('  '+pp+' : '+x.valeurs[e][pp]+((s.unites||{})[pp]?' '+s.unites[pp]:'')))});
+  L.push('')});
+ let blob=new Blob([L.join('\n')],{type:'text/plain;charset=utf-8'});
+ let a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ a.download='Historique-releve-'+nowLocal().slice(0,10)+'.txt';document.body.appendChild(a);a.click();
+ setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function relHistReset(){let s=relState();if(!s.hist.length){alert("Historique déjà vide");return}
+ relCodePrompt('Code du chef mécanicien',function(c){if(c===null)return;
+  if(c!==relState().chefCode){alert('Code incorrect');return}
+  if(!confirm("Réinitialiser l'historique ? Tous les relevés enregistrés seront effacés."))return;
+  let s2=relState();s2.hist=[];s2.histKeys=[];s2.histSavedFor='';save();relRender()})}
+let relHistEquip='';
+function relHistChoix(v){relHistEquip=v;relRender()}
+function relTemps(v){let d=mgWall(v);return isNaN(d)?0:d.getTime()}
+function relHM(v){let d=mgWall(v);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function relJour(v){let d=mgWall(v),j=['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'],mo=['Jan','Fév','Mar','Avr','Mai','Jun','Jul','Aoû','Sep','Oct','Nov','Déc'];
+ return j[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+' '+mo[d.getMonth()]+' '+String(d.getFullYear()).slice(2)}
+function relHistView(s){if(!s.hist.length)return '<p>Aucun quart terminé.</p>';
+ let equips=(s.equipements||[]).filter(e=>!s.relActifs||s.relActifs.indexOf(e)>=0);
+ s.hist.forEach(x=>Object.keys(x.valeurs||{}).forEach(e=>{if(equips.indexOf(e)<0&&(s.equipements||[]).indexOf(e)<0)equips.push(e)}));
+ if(equips.indexOf(relHistEquip)<0)relHistEquip=equips[0]||'';
+ let sel=equips.length?'<select onchange="relHistChoix(this.value)" style="width:100%;padding:8px;font-size:15px;margin:4px 0 10px">'
+  +equips.map(e=>'<option value="'+relEsc(e)+'"'+(e===relHistEquip?' selected':'')+'>'+relEsc(e)+'</option>').join('')+'</select>':'';
+ let params=[];(s.parametres||[]).forEach(pp=>{if(s.hist.some(x=>x.valeurs&&x.valeurs[relHistEquip]&&x.valeurs[relHistEquip][pp]!==undefined))params.push(pp)});
+ s.hist.forEach(x=>Object.keys((x.valeurs||{})[relHistEquip]||{}).forEach(pp=>{if(params.indexOf(pp)<0)params.push(pp)}));
+ let th='style="text-align:left;padding:6px;border-bottom:1px solid #888;white-space:nowrap"';
+ let td='style="padding:6px;border-bottom:1px solid #555;white-space:nowrap"';
+ let head='<tr><th '+th+'>Quart</th><th '+th+'>Technicien</th>'
+  +params.map(pp=>'<th '+th+'>'+relEsc(pp)+((s.unites||{})[pp]?' '+relEsc(s.unites[pp]):'')+'</th>').join('')+'</tr>';
+ let jourVu='';
+ let vus={},presents={};s.hist.forEach(x=>{if(!x.absent)presents[x.tech+'|'+relTemps(x.fin)]=1});let rows=s.hist.filter(x=>{if(x.absent&&presents[x.tech+'|'+relTemps(x.fin)])return false;let k=x.tech+'|'+relTemps(x.debut)+'|'+relTemps(x.fin)+'|'+(x.absent?'A':'')+'|'+JSON.stringify(x.valeurs||{});if(vus[k])return false;vus[k]=1;return true}).slice().sort((a,b)=>(relTemps(b.debut)-relTemps(a.debut))||(relTemps(b.fin)-relTemps(a.fin))||(relTemps(b.date)-relTemps(a.date))).map(x=>{
+  let jour=relJour(x.debut);
+  let entete='';
+  if(jour!==jourVu){jourVu=jour;
+   entete='<tr><td colspan="'+(params.length+2)+'" style="padding:8px 6px 4px;font-weight:800;border-bottom:1px solid #888">'+jour+'</td></tr>'}
+  let heures=relHM(x.debut)+' → '+relHM(x.fin);
+  if(x.absent)return entete+'<tr><td '+td+'>'+heures+'</td>'
+   +'<td '+td+' colspan="'+(params.length+1)+'"><b style="color:red">'+relEsc(x.tech)+' absent pendant son quart</b></td></tr>';
+  let vals=(x.valeurs||{})[relHistEquip]||{};
+  return entete+'<tr><td '+td+'>'+heures+'</td><td '+td+'><b>'+relEsc(x.tech)+'</b></td>'
+   +params.map(pp=>'<td '+td+'>'+(vals[pp]===undefined||String(vals[pp]).trim()===''?'—':relEsc(vals[pp]))+'</td>').join('')+'</tr>'}).join('');
+ return sel+'<div style="overflow-x:auto"><table style="border-collapse:collapse;min-width:100%">'+head+rows+'</table></div>'}
+function relParamEdit(el,i){if(el.dataset.edit)return;let s=relState(),ancien=s.parametres[i];if(!ancien)return;
+ el.dataset.edit='1';el.innerHTML='';
+ let inp=document.createElement('input');inp.value=ancien;inp.style.cssText='width:110px;padding:5px;font-size:14px';
+ let un=document.createElement('input');un.value=(s.unites||{})[ancien]||'';un.placeholder='Unité';
+ un.setAttribute('list','dl_rel_unites');un.style.cssText='width:58px;padding:5px;font-size:14px;margin-left:4px';
+ el.appendChild(inp);el.appendChild(un);inp.focus();inp.select();
+ let fini=false;
+ function valider(){if(fini)return;fini=true;let nom=inp.value.trim(),u=un.value.trim();
+  if(!nom){relRender();return}
+  let s2=relState();
+  if(nom!==ancien&&s2.parametres.indexOf(nom)>=0){alert('Ce paramètre existe déjà');relRender();return}
+  if(nom!==ancien){s2.parametres[i]=nom;
+   Object.keys(s2.assoc||{}).forEach(e=>{s2.assoc[e]=s2.assoc[e].map(pp=>pp===ancien?nom:pp)});
+   Object.keys(s2.valeurs||{}).forEach(e=>{if(s2.valeurs[e]&&ancien in s2.valeurs[e]){s2.valeurs[e][nom]=s2.valeurs[e][ancien];delete s2.valeurs[e][ancien]}});
+   (s2.hist||[]).forEach(x=>Object.keys(x.valeurs||{}).forEach(e=>{if(ancien in x.valeurs[e]){x.valeurs[e][nom]=x.valeurs[e][ancien];delete x.valeurs[e][ancien]}}));
+   delete s2.unites[ancien]}
+  if(u)s2.unites[nom]=u;else delete s2.unites[nom];
+  save();relRender()}
+ inp.addEventListener('keydown',e=>{if(e.key==='Enter')un.focus();if(e.key==='Escape'){fini=true;relRender()}});
+ un.addEventListener('keydown',e=>{if(e.key==='Enter')valider();if(e.key==='Escape'){fini=true;relRender()}});
+ el.addEventListener('focusout',()=>setTimeout(()=>{if(!el.contains(document.activeElement))valider()},0))}
+function relEnregistrer(){let s=relState(),equip=relSelEquip;if(!equip)return;
+ let o={},src=s.valeurs[equip]||{};
+ Object.keys(src).forEach(pp=>{if(String(src[pp]).trim()!=='')o[pp]=src[pp]});
+ if(!Object.keys(o).length){alert('Remplis les cages avant Enregistrer');return}
+ let p=relPlanNow(),tech=s.tech||(p?p.nom:'');
+ if(!tech){alert("Clique Présent dans Quart en cours avant Enregistrer");return}
+ let fin=relTechFin(s)||nowLocal(),debut=s.techDebut||nowLocal();
+ let ent=s.hist.filter(x=>!x.absent&&x.tech===tech&&x.fin===fin)[0];
+ if(!ent){ent={tech:tech,debut:debut,fin:fin,date:nowLocal(),valeurs:{}};s.hist.push(ent)}
+ ent.valeurs=ent.valeurs||{};ent.valeurs[equip]=o;ent.date=nowLocal();
+ s.valeurs[equip]={};save();relRender()}
+function relSnapshot(){let s=relState();if(!s.actif)return;let now=mgNow();
+ s.histKeys=s.histKeys||[];if(s.histSavedFor&&s.histKeys.indexOf(s.histSavedFor)<0)s.histKeys.push(s.histSavedFor);
+ let vals={};Object.keys(s.valeurs||{}).forEach(e=>{let o={};Object.keys(s.valeurs[e]||{}).forEach(pp=>{if(String(s.valeurs[e][pp]).trim()!=='')o[pp]=s.valeurs[e][pp]});if(Object.keys(o).length)vals[e]=o});
+ let hasVals=Object.keys(vals).length>0,changed=false;
+ (s.plan||[]).forEach(pl=>{[[pl.debut,pl.fin],[pl.debut2,pl.fin2]].forEach(q=>{if(!q[0]||!q[1])return;
+  for(let j=-1;j<=0;j++){let a=q[0].split(':'),b=q[1].split(':');
+   let deb=new Date(now);deb.setDate(deb.getDate()+j);deb.setHours(+a[0],+a[1],0,0);
+   let fin=new Date(deb);fin.setHours(+b[0],+b[1],0,0);if(fin<=deb)fin.setDate(fin.getDate()+1);
+   if(now<new Date(fin-5*60000))continue;
+   if(s.debut&&fin<=new Date(String(s.debut).replace(' ','T')))continue;
+   if(now-fin>24*3600000)continue;
+   let finS=fmtLocal(fin),cle=pl.nom+'|'+finS;
+   if(s.histKeys.indexOf(cle)>=0)continue;
+   if(s.hist.some(x=>x.tech===pl.nom&&(x.fin===finS||relTemps(x.fin)===relTemps(finS)))){s.histKeys.push(cle);changed=true;continue}
+   let present=(s.tech===pl.nom&&s.techDebut&&new Date(String(s.techDebut).replace(' ','T'))<fin&&new Date(String(s.techDebut).replace(' ','T'))>=new Date(deb-12*3600000));
+   if(s.tech===pl.nom&&s.techDebut&&new Date(String(s.techDebut).replace(' ','T'))>=fin)continue;
+   if(present&&hasVals){s.histKeys.push(cle);s.histSavedFor=cle;
+    s.hist.push({tech:pl.nom,debut:s.techDebut||fmtLocal(deb),fin:finS,date:nowLocal(),valeurs:vals});changed=true}
+   else if(now>=fin){s.histKeys.push(cle);s.histSavedFor=cle;
+    s.hist.push({tech:pl.nom,debut:fmtLocal(deb),fin:finS,date:nowLocal(),absent:true,valeurs:{}});changed=true}
+  }})});
+ if(changed){save();try{relRender()}catch(e){}}
+}
+function relReste(){relSnapshot();let s=relState(),el=document.getElementById('relReste'),fin=relTechFin(s);if(!el||!fin)return;let ms=new Date(fin)-mgNow();if(ms<=0){if(!window._relFinVu){window._relFinVu=fin;relRender()}ms=0}else window._relFinVu='';let h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),sec=Math.floor(ms%60000/1000);el.textContent=h+'h '+String(m).padStart(2,'0')+'min '+String(sec).padStart(2,'0')+'s'}
 setInterval(function(){relReste();let q=document.getElementById('rel-quart');if(q&&q.offsetParent!==null){let p=relPlanNow(),nom=p?p.nom:'';if(window._relPlanNom!==undefined&&window._relPlanNom!==nom)relRender();window._relPlanNom=nom}},1000);
 function relParamMove(i,dir){let s=relState(),j=i+dir;if(j<0||j>=s.parametres.length)return;let tmp=s.parametres[i];s.parametres[i]=s.parametres[j];s.parametres[j]=tmp;save();relRender()}
 function relCodePrompt(titre,cb){let d=document.createElement('div');d.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:9999';d.innerHTML='<div style="background:#102f4d;color:#fff;padding:22px;border-radius:12px;width:min(320px,90vw)"><div style="font-size:16px;font-weight:700;margin-bottom:10px">'+titre+'</div><input type="password" autocomplete="off" style="width:100%;padding:8px;font-size:16px;box-sizing:border-box;border-radius:8px;border:1px solid #666;background:#000;color:#fff"><div style="display:flex;gap:10px;margin-top:14px"><button type="button" data-ok style="flex:1;padding:8px;font-size:14px;background:#1a7f37;color:#fff;border:0;border-radius:8px">OK</button><button type="button" data-ann style="flex:1;padding:8px;font-size:14px;background:#c0392b;color:#fff;border:0;border-radius:8px">Annuler</button></div></div>';document.body.appendChild(d);let inp=d.querySelector('input');inp.focus();function fin(v){d.remove();cb(v)}d.querySelector('[data-ok]').onclick=function(){fin(inp.value)};d.querySelector('[data-ann]').onclick=function(){fin(null)};inp.onkeydown=function(e){if(e.key==='Enter')fin(inp.value);if(e.key==='Escape')fin(null)}}
@@ -243,7 +376,7 @@ function setVal(id,v){let e=document.getElementById(id);if(e)e.value=(v==null?''
 function save(){try{localStorage.setItem(KEY,JSON.stringify(D));localStorage.setItem('baltic_backup',JSON.stringify(D));}catch(e){}try{render();}catch(e){}if(window.__queueSyncBaltic)window.__queueSyncBaltic();}
 function rob(g){if(!g)return 0;return (+g.s||0)+(+g.a||0)+(+g.m||0)+(+g.t||0);}
 function last(a,k){if(!a||!a.length)return {v:'—',dd:'',hd:'00:00',da:'',ha:'00:00',d:'',escale:'—',q:0,b:'—',a:'',mach:'—',t:0,s:0,m:0};return a.map((x,i)=>({...x,_o:i})).sort((x,y)=>(x[k]||'').localeCompare(y[k]||'')||x._o-y._o)[a.length-1]}
-function todayStr(){let n=new Date();return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')}
+function todayStr(){let n=mgNow();return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')}
 function fmt(d){if(!d)return '';let x=new Date(d+'T00:00:00'),j=['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'],mo=['Jan','Fév','Mar','Avr','Mai','Jun','Jul','Aoû','Sep','Oct','Nov','Déc'];return j[x.getDay()]+' '+String(x.getDate()).padStart(2,'0')+' '+mo[x.getMonth()]+' '+String(x.getFullYear()).slice(2)}
 function duree(v){if(!v||!v.dd||!v.da)return '—';let a=new Date(v.dd+'T'+(v.hd||'00:00')),b=new Date(v.da+'T'+(v.ha||'00:00')),m=Math.round((b-a)/60000);if(isNaN(m)||m<0)return '—';return Math.floor(m/60)+'H'+String(m%60).padStart(2,'0');}
 function cmToLitres(cm){let t=[...D.tank6].sort((a,b)=>a.cm-b.cm);if(t.length<2||cm===''||isNaN(cm))return null;cm=+cm;for(let p of t)if(p.cm===cm)return p.l;if(cm<t[0].cm){let a=t[0],b=t[1];return Math.round(a.l+(cm-a.cm)*(b.l-a.l)/(b.cm-a.cm));}if(cm>t[t.length-1].cm){let a=t[t.length-2],b=t[t.length-1];return Math.round(a.l+(cm-a.cm)*(b.l-a.l)/(b.cm-a.cm));}for(let i=0;i<t.length-1;i++){let a=t[i],b=t[i+1];if(cm>a.cm&&cm<b.cm)return Math.round(a.l+(cm-a.cm)*(b.l-a.l)/(b.cm-a.cm));}return null;}
@@ -252,14 +385,16 @@ function calcEau(){let a=cmToM3(D.fwAft,document.getElementById('e_aft').value);
 function showConv(){let cm=document.getElementById('g_tcm').value;let el=document.getElementById('convTank6');let L=cmToLitres(cm);el.textContent=L===null?'':L.toLocaleString()+' L';}
 function filterTravSearch(q){let norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');let mots=norm(q).trim().split(/\s+/).filter(Boolean);let list=document.getElementById('travList');if(!list)return;let total=0;list.querySelectorAll(':scope > .card').forEach(card=>{let titre=norm(card.querySelector('p')?card.querySelector('p').textContent:'');let visibles=0;card.querySelectorAll('table tr').forEach((tr,i)=>{if(i===0)return;let txt=titre+' '+norm(tr.textContent);let ok=mots.every(m=>txt.includes(m));tr.style.display=ok?'':'none';if(ok)visibles++;});card.style.display=visibles?'':'none';total+=visibles;});let nr=document.getElementById('trav_no_result');if(nr)nr.style.display=(mots.length&&!total)?'':'none';}
 function travRows(g){let out=[],seen={};for(let x of g.rows){let k=(x.d||'')+'|'+String(x.mach||'').trim().toUpperCase();if(!seen[k]){seen[k]={d:x.d,mach:x.mach,items:[]};out.push(seen[k]);}seen[k].items.push(x);}let heure=x=>{let m=String((x.h||'')+' '+(x.t||'')).match(/(\d{1,2})[H:](\d{2})/);return m?(+m[1])*60+(+m[2]):9999;};let lastD=null;out.sort((a,b)=>(b.d||'').localeCompare(a.d||'')||String(a.mach||'').localeCompare(String(b.mach||''),'fr'));return out.map(gr=>{gr.items.sort((a,b)=>heure(a)-heure(b));let dcell=gr.d!==lastD?fmt(gr.d):'';lastD=gr.d;return `<tr><td style="text-align:left;vertical-align:top;white-space:nowrap">${dcell}</td><td style="text-align:left;vertical-align:top">${gr.mach||''}</td><td style="text-align:left;vertical-align:top">${gr.items.map(x=>`<div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><span>${x.h?x.h.replace(':','H')+' - ':''}${String(x.t||'').replace(/\n/g,'<br>')}</span><span style="flex:none"><button class="ib" title="Modifier" onclick="editTrav(${x._i})">✏️</button> <button class="delbtn" title="Supprimer" onclick="del('trav',${x._i})">${TRASH}</button></span></div>`).join('')}</td><td></td></tr>`;}).join('');}
-function resteTache(m,t){if(t.interUnit==='j'){let base=t.dernDate?new Date(t.dernDate+'T00:00:00'):new Date();let now=new Date();now.setHours(0,0,0,0);let r=Math.round((base-now)/86400000)+(+t.inter||0);return{r:r,unit:'jour(s)',rh:r*24};}let r=(+t.dern||0)+(+t.inter||0)-(+m.horo||0);return{r:r,unit:'h',rh:r};}
-function render(){
+function resteTache(m,t){if(t.interUnit==='j'){let base=t.dernDate?new Date(t.dernDate+'T00:00:00'):mgNow();let now=mgNow();now.setHours(0,0,0,0);let r=Math.round((base-now)/86400000)+(+t.inter||0);return{r:r,unit:'jour(s)',rh:r*24};}let r=(+t.dern||0)+(+t.inter||0)-(+m.horo||0);return{r:r,unit:'h',rh:r};}
+function horoVersTrav(machName,taskName,iso,heureTxt){if(!Array.isArray(D.trav))D.trav=[];let deja=D.trav.some(x=>x.d===iso&&(x.mach||'')===machName&&String(x.t||'').indexOf(taskName)>=0);if(deja)return false;let esc='';try{let o=(D.escales||[]).find(e=>!e.fin);esc=o?o.escale:(D.escale||'')}catch(e){}D.trav.push({d:iso,escale:esc,mach:machName,h:'',t:(heureTxt?heureTxt+' - ':'')+taskName,src:'horo'});return true}
+function horoTravBackfill(){try{let ajout=false;(D.mach||[]).forEach(m=>(m.histo||[]).forEach(x=>{if(x&&x.d&&x.n&&horoVersTrav(m.n,x.n,String(x.d).slice(0,10),''))ajout=true}));if(ajout)save()}catch(e){}}
+function render(){horoTravBackfill();
 let dg=last(D.gas,'d'),de=last(D.eau,'d'),dv=last(D.voy,'dd'),db=last(D.bal,'d'),dt=last(D.trav,'d');
 let robDepE=[...D.gas].filter(x=>x.escale&&x.escale.trim().toUpperCase()==='ROB DEPART').sort((a,b)=>(a.d||'').localeCompare(b.d||'')).pop(),robArrE=[...D.gas].filter(x=>x.escale&&x.escale.trim().toUpperCase()==='ROB ARRIVEE').sort((a,b)=>(a.d||'').localeCompare(b.d||'')).pop(),autoGD=robDepE?rob(robDepE):'',autoGA=robArrE?rob(robArrE):'',autoConso=(autoGD!==''&&autoGA!=='')?autoGD-autoGA:'';
 let voyagesC=[...new Set(D.voy.map(x=>x.v).filter(Boolean))].sort().map(v=>`<div onclick="pickCombo('v_v','${v.replace(/'/g,"\\'")}')">${v}</div>`).join('');
 function escalesC(id){return [...new Set([...D.escales.map(x=>x.escale),...D.gas.map(x=>x.escale),...D.eau.map(x=>x.escale),...D.bal.map(x=>x.escale),...D.trav.map(x=>x.escale)].filter(Boolean))].sort().map(l=>`<div onclick="pickCombo('${id}','${l.replace(/'/g,"\\'")}')">${l}</div>`).join('');}
 let proche=(()=>{let all=[];D.mach.forEach(m=>(m.taches||[]).forEach(t=>all.push({n:m.n+' — '+t.n,proch:t.dern+t.inter,rest:resteTache(m,t).rh})));return all.length?all.sort((a,b)=>a.rest-b.rest)[0]:{n:'—',rest:0,proch:0};})();
-document.getElementById('dash').innerHTML=`<div class="grid"><div class="card"><h2>GASOIL RESTANT A BORD</h2><div class="big">${rob(dg).toLocaleString()} L</div><div class="small">${fmt(dg.d)} — ${dg.escale}</div></div><div class="card"><h2>EAU DOUCE RESTANT A BORD</h2><div class="big">${de.q} T</div><div class="small">${fmt(de.d)} — ${de.escale}</div></div><div class="card"><h2>HUILE RESTANT A BORD</h2><div class="big" style="font-size:24px">15W40 : ${(dg.o15||0).toLocaleString()} L</div><div class="big" style="font-size:24px">Oil 68 : ${(dg.o68||0).toLocaleString()} L</div><div class="small">${fmt(dg.d)} — ${dg.escale}</div></div>${(()=>{let al=[];D.mach.forEach(m=>(m.taches||[]).forEach(t=>{let rr=resteTache(m,t),r=rr.rh;if(r>0&&r<48)al.push({n:m.n,t:t.n,r:rr.r,u:rr.unit})}));return al.length?`<div class="card" style="border:2px solid #e74c3c"><h2>⚠️ ALERTE</h2>${al.sort((a,b)=>a.r-b.r).map(x=>`<p><b>${escA(x.n)} — ${escA(x.t)} — reste ${x.r} ${x.u||'h'}</b></p>`).join('')}</div>`:''})()}${(()=>{let au=[];D.mach.forEach(m=>(m.taches||[]).forEach(t=>{let rr=resteTache(m,t),r=rr.rh;if(r<=0)au.push({n:m.n,t:t.n,r:rr.r,u:rr.unit})}));return au.length?`<div class="card" style="border:2px solid #e74c3c"><h2>🔴 EN RETARD</h2>${au.sort((a,b)=>a.r-b.r).map(x=>`<p><b>${escA(x.n)} — ${escA(x.t)} — reste ${x.r} ${x.u||'h'}</b></p>`).join('')}</div>`:''})()}</div>`;
+document.getElementById('dash').innerHTML=`<div class="grid"><div class="card"><h2>GASOIL RESTANT A BORD</h2><div class="big">${rob(dg).toLocaleString()} L</div><div class="small">${fmt(dg.d)} — ${dg.escale}</div></div><div class="card"><h2>EAU DOUCE RESTANT A BORD</h2><div class="big">${de.q} T</div><div class="small">${fmt(de.d)} — ${de.escale}</div></div><div class="card"><h2>HUILE RESTANT A BORD</h2><div class="big" style="font-size:24px">15W40 : ${(dg.o15||0).toLocaleString()} L</div><div class="big" style="font-size:24px">Oil 68 : ${(dg.o68||0).toLocaleString()} L</div><div class="small">${fmt(dg.d)} — ${dg.escale}</div></div>${(()=>{let al=[];D.mach.forEach(m=>(m.taches||[]).forEach(t=>{let rr=resteTache(m,t),r=rr.rh;if(r>0&&r<=100)al.push({n:m.n,t:t.n,r:rr.r,rh:r,u:rr.unit})}));return al.length?`<div class="card" style="border:2px solid #e67e22"><h2>⚠️ ALERTE</h2>${al.sort((a,b)=>a.rh-b.rh).map(x=>`<p class="${x.rh<50?'rouge':'orange'}" style="padding:6px;border-radius:6px"><b>${escA(x.n)} — ${escA(x.t)} — reste ${x.r} ${x.u||'h'}</b></p>`).join('')}</div>`:''})()}${(()=>{let au=[];D.mach.forEach(m=>(m.taches||[]).forEach(t=>{let rr=resteTache(m,t),r=rr.rh;if(r<=0)au.push({n:m.n,t:t.n,r:rr.r,u:rr.unit})}));return au.length?`<div class="card" style="border:2px solid #e74c3c"><h2>🔴 EN RETARD</h2>${au.sort((a,b)=>a.r-b.r).map(x=>`<p><b>${escA(x.n)} — ${escA(x.t)} — reste ${x.r} ${x.u||'h'}</b></p>`).join('')}</div>`:''})()}</div>`;
 document.getElementById('voy').innerHTML=((D.escales.some(e=>!e.fin)&&editVoyIdx<0)?`<div class="card"><h2>FINIS D'ABORD L'ESCALE EN COURS DANS ESCALE POUR OUVRIR LE VOYAGE</h2></div>`:`<div class="card"><h2>+ Ajouter un voyage</h2><label>Voyage — taper ou choisir ▼</label><div class="combo"><input id="v_v" onclick="showCombo('v_v_list')" onfocus="showCombo('v_v_list')" oninput="filterCombo('v_v','v_v_list')"><button type="button" class="cbtn" onclick="toggleCombo('v_v_list')">▼</button><div id="v_v_list" class="clist" hidden>${voyagesC}</div></div><div class="row" style="grid-template-columns:1fr 1fr 1fr"><div><label>Départ</label><input id="v_dd" type="date" value="${todayStr()}"></div><div><label>Heure</label><input id="v_hd" type="time" value="06:00"></div><div><label>GO</label><input id="v_gd" type="number" oninput="calcConsoVoy()" placeholder="Départ" value="${autoGD}"></div></div><div class="row" style="grid-template-columns:1fr 1fr 1fr"><div><label>Arrivée</label><input id="v_da" type="date" value="${todayStr()}"></div><div><label>Heure</label><input id="v_ha" type="time" value="18:00"></div><div><label>GO</label><input id="v_ga" type="number" oninput="calcConsoVoy()" placeholder="Arrivée" value="${autoGA}"></div></div><label>Consommation durant le voyage</label><input id="v_c" type="number" value="${autoConso}"><p class="small">GO départ pris du ROB de l'escale « ROB DEPART », GO arrivée pris du ROB de « ROB ARRIVEE » (Gasoil+Oil).</p><button class="add" onclick="addVoy()">${editVoyIdx>=0?'Enregistrer la modification':'Ajouter'}</button></div>`)+`<div class="card"><table><tr><th>Voyage</th><th>Départ</th><th>Arrivée</th><th>Durée</th><th>Gasoil départ</th><th>Gasoil arrivée</th><th>Conso</th><th></th></tr>${[...D.voy].sort((a,b)=>b.dd.localeCompare(a.dd)).map(x=>`<tr><td>${x.v}</td><td>${fmt(x.dd)} ${x.hd}</td><td>${fmt(x.da)} ${x.ha}</td><td>${duree(x)}</td><td>${x.robDep??""}</td><td>${x.robArr??""}</td><td>${x.conso}</td><td><button class="ib" title="Modifier" onclick="editVoy(${D.voy.indexOf(x)})">✏️</button> <button class="delbtn" title="Supprimer" onclick="del('voy',${D.voy.indexOf(x)})">${TRASH}</button></td></tr>`).join('')}</table></div>`;
 
 let consoGas=D.gas.map((g,i)=>i===0?'—':rob(D.gas[i-1])-rob(g));let conso15=D.gas.map((g,i)=>i===0?'—':(D.gas[i-1].o15||0)-(g.o15||0));let conso68=D.gas.map((g,i)=>i===0?'—':(D.gas[i-1].o68||0)-(g.o68||0));
@@ -274,9 +409,8 @@ function titreGroupe(g){if(!g.escale)return 'En route';let t='Escale : '+escA(g.
 function groupByEscale(rows){let esc=[...D.escales].map((e,i)=>({...e,_i:i})).sort((a,b)=>(a.debut||'').localeCompare(b.debut||'')||a._i-b._i);let byEsc={},impl={};rows.forEach((x,idx)=>{let e=null;for(let pp of esc){if(pp.escale!==x.escale||!pp.debut)continue;if(x.d>=pp.debut&&(!pp.fin||x.d<=pp.fin)){e=pp;break;}}if(!e){let before=esc.filter(pp=>pp.escale===x.escale&&pp.debut&&pp.debut<=x.d);if(before.length)e=before[before.length-1];else{let same=esc.filter(pp=>pp.escale===x.escale&&pp.debut);if(same.length)e=same[0];}}if(e)(byEsc[e._i]=byEsc[e._i]||[]).push({...x,_i:idx});else{let k=x.escale||'';(impl[k]=impl[k]||[]).push({...x,_i:idx});}});let groups=[];for(let e of esc){if(byEsc[e._i])groups.push({escale:e.escale,debut:e.debut,fin:e.fin,rows:[...byEsc[e._i]].sort((a,b)=>b.d.localeCompare(a.d)||b._i-a._i)});}for(let k of Object.keys(impl)){groups.push({escale:k,debut:'',fin:'',rows:[...impl[k]].sort((a,b)=>b.d.localeCompare(a.d))});}groups.sort((a,b)=>{let la=a.debut||(a.rows[0]?a.rows[0].d:''),lb=b.debut||(b.rows[0]?b.rows[0].d:'');return lb.localeCompare(la);});return groups;}
 function groupTrav(){return groupByEscale(D.trav);}
 function escEnCoursTxt(){let o=D.escales.find(e=>!e.fin);return `Escale en cours : <b>${o?escA(o.escale):'En route'}</b>`;}
-document.getElementById('trav').innerHTML=`<div class="card"><h2>Escales</h2><p class="small">Ajoute l'escale quand tu arrives. Tu peux revenir dans la même ville : ajoute une nouvelle escale avec le même nom, la date reste continue.</p>${(()=>{let o=D.escales.find(e=>!e.fin);if(o&&editEscaleIdx<0)return `<p class="small"><b>Escale en cours : ${escA(o.escale)}</b></p><button class="add" title="Finir cette escale aujourd'hui" onclick="finirEscale(${D.escales.indexOf(o)})">Finir l'escale</button>`;return `<div class="row" style="grid-template-columns:1fr 1fr"><div><label>Escale — taper ou choisir ▼</label><div class="combo"><input id="es_escale" onclick="showCombo('es_escale_list')" onfocus="showCombo('es_escale_list')" oninput="filterCombo('es_escale','es_escale_list')"><button type="button" class="cbtn" onclick="toggleCombo('es_escale_list')">▼</button><div id="es_escale_list" class="clist" hidden>${escalesC('es_escale')}</div></div></div><div><label>Début</label><input id="es_deb" type="date" value="${todayStr()}"></div></div><button class="add" onclick="addEscale()">${editEscaleIdx>=0?'Enregistrer la modification':'Ajouter une escale'}</button>`;})()}${[...D.escales].sort((a,b)=>(b.debut||'').localeCompare(a.debut||'')).map(e=>'<div class="row"><div><b>Escale : '+escA(e.escale)+'</b> — du '+fmt(e.debut)+(e.fin?(' au '+fmt(e.fin)):' — en cours')+'</div><div>'+'<button class="ib" title="Modifier" onclick="editEscale('+D.escales.indexOf(e)+')">✏️</button> <button class="delbtn" title="Supprimer" onclick="delEscale('+D.escales.indexOf(e)+')">'+TRASH+'</button></div></div>').join('')||'<p>Aucune escale pour le moment.</p>'}</div><div class="card"><h2>+ Ajouter un travail</h2><div class="row" style="grid-template-columns:1fr 1fr"><div><label>Date</label><input id="t_d" type="date" value="${todayStr()}"></div><div><label>Equipement</label><div class="combo"><input id="t_m" placeholder="Equipement" style="border-radius:10px" autocomplete="off" onfocus="showCombo('t_m_list')" onclick="showCombo('t_m_list')" oninput="filterCombo('t_m','t_m_list')"><div id="t_m_list" class="clist" hidden>${[...new Set(D.trav.map(x=>String(x.mach||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr')).map(v=>`<div onclick="pickCombo('t_m',this.textContent)">${escA(v)}</div>`).join('')}</div></div></div></div><label>Travail <input id="t_hpick" type="time" style="width:auto;display:inline-block;padding:4px 6px" onchange="insertHeureTrav(this.value)"></label><textarea id="t_t" placeholder="10H00 - ..."></textarea><button class="add" onclick="addTrav()">${editTravIdx>=0?'Enregistrer la modification':'Ajouter'}</button><label style="margin-top:10px">🔎 Rechercher dans les travaux effectués</label><input id="trav_search" type="search" placeholder="Mot clé : vidange, filtre, MA1..." oninput="filterTravSearch(this.value)"></div><div id="travList">${groupTrav().map(g=>`<div class="card"><p><b>${titreGroupe(g)}</b></p><table style="table-layout:fixed;width:100%"><tr><th style="width:110px;text-align:left;vertical-align:top">Date</th><th style="width:120px;text-align:left;vertical-align:top">Equipement</th><th style="text-align:left;vertical-align:top">Travail</th><th style="width:1px"></th></tr>${travRows(g)}</table></div>`).join('')||'<div class="card"><p>Aucun travail pour le moment.</p></div>'}</div><div class="card" id="trav_no_result" style="display:none"><p>Aucun travail trouvé pour ce mot clé.</p></div>`;
-document.getElementById('mach').innerHTML=`<div class="card"><div style="display:flex;gap:10px;flex-wrap:wrap">${D.mach.map((m,i)=>`<div style="flex:1;min-width:90px;text-align:center;border:2px solid ${selMach===i?'#e67e22':'#cbd5dd'};border-radius:8px;padding:4px"><button class="ib" style="width:100%;font-size:15px;font-weight:bold;padding:4px;color:inherit" title="Voir les tâches" onclick="toggleMach(${i})">${escA(m.n)}</button>${m.unit==='j'?`<input type="date" style="text-align:center;padding:4px 6px;margin:2px 0;font-size:14px" value="${m.horoDate||''}" onchange="D.mach[${i}].horoDate=this.value;save()">`:`<input type="number" style="text-align:center;padding:4px 6px;margin:2px 0;font-size:14px" value="${m.horo}" onchange="D.mach[${i}].horo=+this.value;save()">`}<select style="width:auto;padding:2px;font-size:13px" onchange="D.mach[${i}].unit=this.value;if(this.value==='j'&&!D.mach[${i}].horoDate){let d=new Date();D.mach[${i}].horoDate=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}save()"><option value="h" ${m.unit!=='j'?'selected':''}>compteur</option><option value="j" ${m.unit==='j'?'selected':''}>jour</option></select></div>`).join('')}</div></div>`+(selMach>=0&&D.mach[selMach]?(()=>{let m=D.mach[selMach],i=selMach;return `<div class="card"><h2>Tâches — ${escA(m.n)} <button class="ib" title="Modifier l'équipement" onclick="editMach(${i})">✏️</button> <button class="delbtn" title="Supprimer l'équipement" onclick="del('mach',${i})">${TRASH}</button></h2><table class="horo"><tr><th>Nom de tâche</th><th>Dernière tâche</th><th>Intervalle</th><th>Reste</th><th>Action</th></tr>${(m.taches||[]).map((t,j)=>{let rr=resteTache(m,t),r=rr.r,cls=rr.rh<50?'rouge':rr.rh<=100?'orange':'vert';return `<tr><td><input class="note" value="${escA(t.n)}" onchange="D.mach[${i}].taches[${j}].n=this.value;save()"></td><td>${t.interUnit==='j'?`<input style="width:135px" type="date" value="${t.dernDate||''}" onchange="D.mach[${i}].taches[${j}].dernDate=this.value;save()">`:`<input style="width:80px" type="number" value="${t.dern}" onchange="D.mach[${i}].taches[${j}].dern=+this.value;save()">`}</td><td style="white-space:nowrap"><input style="width:65px" type="number" value="${t.inter}" onchange="D.mach[${i}].taches[${j}].inter=+this.value;save()"> <select style="width:auto;padding:4px" onchange="D.mach[${i}].taches[${j}].interUnit=this.value;if(this.value==='j'&&!D.mach[${i}].taches[${j}].dernDate){let d=new Date();D.mach[${i}].taches[${j}].dernDate=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}save()"><option value="h" ${t.interUnit!=='j'?'selected':''}>h</option><option value="j" ${t.interUnit==='j'?'selected':''}>jour</option></select></td><td><span class="badge ${cls}">${r} ${rr.unit}</span></td><td><button class="ib" title="Tâche faite" onclick="faitTache(${i},${j})">Fait</button> <button class="delbtn" title="Supprimer la tâche" onclick="delTache(${i},${j})">${TRASH}</button></td></tr>`}).join('')||'<tr><td colspan="5">Aucune tâche pour le moment.</td></tr>'}</table><h2>Historique des tâches faites</h2><table><tr><th>Date</th><th>Tâche</th><th>Compteur</th><th></th></tr>${(m.histo||[]).map((x,k)=>({x,k})).reverse().map(o=>`<tr><td>${fmt(o.x.d)}</td><td>${escA(o.x.n)}</td><td>${o.x.horo}</td><td><button class="delbtn" title="Supprimer de l'historique" onclick="delHisto(${i},${o.k})">${TRASH}</button></td></tr>`).join('')||'<tr><td colspan="4">Aucune tâche faite pour le moment.</td></tr>'}</table></div>`})():'')+((selMach<0||editMachIdx>=0)?`<div class="card"><h2>${editMachIdx>=0?'Modifier un équipement':'+ Ajouter un équipement'}</h2><div class="row"><div><label>Nom</label><input id="m_n"></div><div><label>Compteur actuel</label><div style="display:flex;gap:6px"><input id="m_horo" type="number"><select id="m_unit" style="width:auto" onchange="let d=document.getElementById('m_horo');d.type=this.value==='j'?'date':'number';d.value=''"><option value="h">compteur</option><option value="j">jour</option></select></div></div></div><button class="add" onclick="addMach()">${editMachIdx>=0?'Enregistrer la modification':'Ajouter'}</button></div>`:'')+(selMach>=0&&D.mach[selMach]?`<div class="card"><div class="row" style="grid-template-columns:2fr 1fr 1fr"><div><label>Nom de tâche</label><input id="t_n"></div><div><label>Dernière tâche</label><input id="t_dern" type="number"></div><div><label>Intervalle</label><div style="display:flex;gap:6px"><input id="t_inter" type="number"><select id="t_interUnit" style="width:auto" onchange="let d=document.getElementById('t_dern');d.type=this.value==='j'?'date':'number';d.value=''"><option value="h">h</option><option value="j">jour</option></select></div></div></div><button class="add" onclick="addTache(${selMach})">Ajouter la tâche</button></div>`:'');
-document.getElementById('listes').innerHTML=`<div class="card"><h2>Escales</h2><p class="small">✏️ = renommer cette escale partout. <span class="delbtn">${TRASH}</span> = enlever ce nom partout (les saisies restent, sans escale).</p>${escalesList().map((l,i)=>editEscaleOld===l?`<div class="row"><div><input id="renameEscale" value="${escA(l)}"></div><div><button class="add" onclick="saveRenameEscale(${i})">Enregistrer</button> <button class="ib" onclick="cancelRename()">Annuler</button></div></div>`:`<div class="row"><div>${escA(l)}</div><div><button class="ib" title="Renommer" onclick="editEscaleName(${i})">✏️</button> <button class="delbtn" title="Supprimer" onclick="delEscaleName(${i})">${TRASH}</button></div></div>`).join('')||'<p>Aucune escale pour le moment.</p>'}</div><div class="card"><h2>Voyages</h2><p class="small">✏️ = renommer ce voyage partout. <span class="delbtn">${TRASH}</span> = supprimer tous les voyages de ce nom.</p>${voyagesList().map((v,i)=>editVoyOld===v?`<div class="row"><div><input id="renameVoy" value="${escA(v)}"></div><div><button class="add" onclick="saveRenameVoy(${i})">Enregistrer</button> <button class="ib" onclick="cancelRename()">Annuler</button></div></div>`:`<div class="row"><div>${escA(v)}</div><div><button class="ib" title="Renommer" onclick="editVoyName(${i})">✏️</button> <button class="delbtn" title="Supprimer" onclick="delVoyName(${i})">${TRASH}</button></div></div>`).join('')||'<p>Aucun voyage pour le moment.</p>'}</div>`;
+document.getElementById('trav').innerHTML=`<div class="card"><h2>Escales</h2><p class="small">Ajoute l'escale quand tu arrives. Tu peux revenir dans la même ville : ajoute une nouvelle escale avec le même nom, la date reste continue.</p>${(()=>{let o=D.escales.find(e=>!e.fin);if(o&&editEscaleIdx<0)return `<p class="small"><b>Escale en cours : ${escA(o.escale)}</b></p><button class="add" title="Finir cette escale aujourd'hui" onclick="finirEscale(${D.escales.indexOf(o)})">Finir l'escale</button>`;return `<div class="row" style="grid-template-columns:1fr 1fr"><div><label>Escale — taper ou choisir ▼</label><div class="combo"><input id="es_escale" onclick="showCombo('es_escale_list')" onfocus="showCombo('es_escale_list')" oninput="filterCombo('es_escale','es_escale_list')"><button type="button" class="cbtn" onclick="toggleCombo('es_escale_list')">▼</button><div id="es_escale_list" class="clist" hidden>${escalesC('es_escale')}</div></div></div><div><label>Début</label><input id="es_deb" type="date" value="${todayStr()}"></div></div><button class="add" onclick="addEscale()">${editEscaleIdx>=0?'Enregistrer la modification':'Ajouter une escale'}</button>`;})()}${[...D.escales].sort((a,b)=>(b.debut||'').localeCompare(a.debut||'')).map(e=>'<div class="row"><div><b>Escale : '+escA(e.escale)+'</b> — du '+fmt(e.debut)+(e.fin?(' au '+fmt(e.fin)):' — en cours')+'</div><div>'+'<button class="ib" title="Modifier" onclick="editEscale('+D.escales.indexOf(e)+')">✏️</button> <button class="delbtn" title="Supprimer" onclick="delEscale('+D.escales.indexOf(e)+')">'+TRASH+'</button></div></div>').join('')||'<p>Aucune escale pour le moment.</p>'}</div><div class="card"><h2>+ Ajouter un travail</h2><div class="row" style="grid-template-columns:1fr 1fr"><div><label>Date</label><input id="t_d" type="date" value="${todayStr()}"></div><div><label>Equipement</label><div class="combo"><input id="t_m" placeholder="Equipement" style="border-radius:10px" autocomplete="off" onfocus="showCombo('t_m_list')" onclick="showCombo('t_m_list')" oninput="filterCombo('t_m','t_m_list')" onchange="escEquipMemo(this.value)"><div id="t_m_list" class="clist" hidden>${[...new Set(D.mach.map(x=>String(x.n||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr')).map(v=>`<div onclick="pickCombo('t_m',this.textContent)">${escA(v)}</div>`).join('')}${(D.equipExtra||[]).slice().sort((a,b)=>a.localeCompare(b,'fr')).map(v=>`<div style="display:flex;justify-content:space-between;align-items:center"><span onclick="pickCombo('t_m',this.textContent)" style="flex:1">${escA(v)}</span><span title="Supprimer ce nom" onclick="event.stopPropagation();escEquipDelNom(this.dataset.n)" data-n="${escA(v)}" style="color:#e74c3c;font-weight:bold;padding:0 8px;cursor:pointer">✕</span></div>`).join('')}</div></div></div></div><label>Travail <input id="t_hpick" type="time" style="width:auto;display:inline-block;padding:4px 6px" onchange="insertHeureTrav(this.value)"></label><textarea id="t_t" placeholder="10H00 - ..."></textarea><button class="add" onclick="addTrav()">${editTravIdx>=0?'Enregistrer la modification':'Ajouter'}</button><label style="margin-top:10px">🔎 Rechercher dans les travaux effectués</label><input id="trav_search" type="search" placeholder="Mot clé : vidange, filtre, MA1..." oninput="filterTravSearch(this.value)"></div><div id="travList">${groupTrav().map(g=>`<div class="card"><p><b>${titreGroupe(g)}</b></p><table style="table-layout:fixed;width:100%"><tr><th style="width:110px;text-align:left;vertical-align:top">Date</th><th style="width:120px;text-align:left;vertical-align:top">Equipement</th><th style="text-align:left;vertical-align:top">Travail</th><th style="width:1px"></th></tr>${travRows(g)}</table></div>`).join('')||'<div class="card"><p>Aucun travail pour le moment.</p></div>'}</div><div class="card" id="trav_no_result" style="display:none"><p>Aucun travail trouvé pour ce mot clé.</p></div>`;
+document.getElementById('mach').innerHTML=`<div class="card"><div style="display:flex;gap:10px;flex-wrap:wrap">${D.mach.map((m,i)=>`<div style="flex:1;min-width:90px;text-align:center;border:2px solid ${selMach===i?'#e67e22':'#cbd5dd'};border-radius:8px;padding:4px"><button class="ib" style="width:100%;font-size:15px;font-weight:bold;padding:4px;color:inherit" title="Voir les tâches" onclick="toggleMach(${i})">${escA(m.n)}</button>${m.unit==='j'?`<input type="date" style="text-align:center;padding:4px 6px;margin:2px 0;font-size:14px" value="${m.horoDate||''}" onchange="D.mach[${i}].horoDate=this.value;save()">`:`<input type="number" style="text-align:center;padding:4px 6px;margin:2px 0;font-size:14px" value="${m.horo}" onchange="D.mach[${i}].horo=+this.value;save()">`}<select style="width:auto;padding:2px;font-size:13px" onchange="D.mach[${i}].unit=this.value;if(this.value==='j'&&!D.mach[${i}].horoDate){let d=mgNow();D.mach[${i}].horoDate=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}save()"><option value="h" ${m.unit!=='j'?'selected':''}>compteur</option><option value="j" ${m.unit==='j'?'selected':''}>jour</option></select></div>`).join('')}</div></div>`+(selMach>=0&&D.mach[selMach]?(()=>{let m=D.mach[selMach],i=selMach;return `<div class="card"><h2>Tâches — ${escA(m.n)} <button class="ib" title="Modifier l'équipement" onclick="editMach(${i})">✏️</button> <button class="delbtn" title="Supprimer l'équipement" onclick="del('mach',${i})">${TRASH}</button></h2><table class="horo"><tr><th>Nom de tâche</th><th>Dernière tâche</th><th>Intervalle</th><th>Reste</th><th>Action</th></tr>${(m.taches||[]).map((t,j)=>{let rr=resteTache(m,t),r=rr.r,cls=rr.rh<50?'rouge':rr.rh<=100?'orange':'vert';return `<tr><td><input class="note" value="${escA(t.n)}" onchange="D.mach[${i}].taches[${j}].n=this.value;save()"></td><td>${t.interUnit==='j'?`<input style="width:135px" type="date" value="${t.dernDate||''}" onchange="D.mach[${i}].taches[${j}].dernDate=this.value;save()">`:`<input style="width:80px" type="number" value="${t.dern}" onchange="D.mach[${i}].taches[${j}].dern=+this.value;save()">`}</td><td style="white-space:nowrap"><input style="width:65px" type="number" value="${t.inter}" onchange="D.mach[${i}].taches[${j}].inter=+this.value;save()"> <select style="width:auto;padding:4px" onchange="D.mach[${i}].taches[${j}].interUnit=this.value;if(this.value==='j'&&!D.mach[${i}].taches[${j}].dernDate){let d=mgNow();D.mach[${i}].taches[${j}].dernDate=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}save()"><option value="h" ${t.interUnit!=='j'?'selected':''}>h</option><option value="j" ${t.interUnit==='j'?'selected':''}>jour</option></select></td><td><span class="badge ${cls}">${r} ${rr.unit}</span></td><td><button class="ib" title="Tâche faite" onclick="faitTache(${i},${j})">Fait</button> <button class="delbtn" title="Supprimer la tâche" onclick="delTache(${i},${j})">${TRASH}</button></td></tr>`}).join('')||'<tr><td colspan="5">Aucune tâche pour le moment.</td></tr>'}</table><h2>Historique des tâches faites — ${escA(m.n)}</h2><table><tr><th>Date</th><th>Tâche</th><th>Compteur</th><th></th></tr>${(m.histo||[]).map((x,k)=>({x,k})).reverse().map(o=>`<tr><td>${fmt(o.x.d)}</td><td>${escA(o.x.n)}</td><td>${o.x.horo}</td><td><button class="delbtn" title="Supprimer de l'historique" onclick="delHisto(${i},${o.k})">${TRASH}</button></td></tr>`).join('')||'<tr><td colspan="4">Aucune tâche faite pour le moment.</td></tr>'}</table></div>`})():'')+((selMach<0||editMachIdx>=0)?`<div class="card"><h2>${editMachIdx>=0?'Modifier un équipement':'+ Ajouter un équipement'}</h2><div class="row"><div><label>Nom</label><input id="m_n"></div><div><label>Compteur actuel</label><div style="display:flex;gap:6px"><input id="m_horo" type="number"><select id="m_unit" style="width:auto" onchange="let d=document.getElementById('m_horo');d.type=this.value==='j'?'date':'number';d.value=''"><option value="h">compteur</option><option value="j">jour</option></select></div></div></div><button class="add" onclick="addMach()">${editMachIdx>=0?'Enregistrer la modification':'Ajouter'}</button></div>`:'')+(selMach>=0&&D.mach[selMach]?`<div class="card"><div class="row" style="grid-template-columns:2fr 1fr 1fr"><div><label>Nom de tâche</label><input id="t_n"></div><div><label>Dernière tâche</label><input id="t_dern" type="number"></div><div><label>Intervalle</label><div style="display:flex;gap:6px"><input id="t_inter" type="number"><select id="t_interUnit" style="width:auto" onchange="let d=document.getElementById('t_dern');d.type=this.value==='j'?'date':'number';d.value=''"><option value="h">h</option><option value="j">jour</option></select></div></div></div><button class="add" onclick="addTache(${selMach})">Ajouter la tâche</button></div>`:'');document.getElementById('listes').innerHTML=`<div class="card"><h2>Escales</h2><p class="small">✏️ = renommer cette escale partout. <span class="delbtn">${TRASH}</span> = enlever ce nom partout (les saisies restent, sans escale).</p>${escalesList().map((l,i)=>editEscaleOld===l?`<div class="row"><div><input id="renameEscale" value="${escA(l)}"></div><div><button class="add" onclick="saveRenameEscale(${i})">Enregistrer</button> <button class="ib" onclick="cancelRename()">Annuler</button></div></div>`:`<div class="row"><div>${escA(l)}</div><div><button class="ib" title="Renommer" onclick="editEscaleName(${i})">✏️</button> <button class="delbtn" title="Supprimer" onclick="delEscaleName(${i})">${TRASH}</button></div></div>`).join('')||'<p>Aucune escale pour le moment.</p>'}</div><div class="card"><h2>Voyages</h2><p class="small">✏️ = renommer ce voyage partout. <span class="delbtn">${TRASH}</span> = supprimer tous les voyages de ce nom.</p>${voyagesList().map((v,i)=>editVoyOld===v?`<div class="row"><div><input id="renameVoy" value="${escA(v)}"></div><div><button class="add" onclick="saveRenameVoy(${i})">Enregistrer</button> <button class="ib" onclick="cancelRename()">Annuler</button></div></div>`:`<div class="row"><div>${escA(v)}</div><div><button class="ib" title="Renommer" onclick="editVoyName(${i})">✏️</button> <button class="delbtn" title="Supprimer" onclick="delVoyName(${i})">${TRASH}</button></div></div>`).join('')||'<p>Aucun voyage pour le moment.</p>'}</div>`;
 }
 let editEscaleOld=null,editVoyOld=null;
 function escA(v){return String(v==null?'':v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');}
@@ -292,6 +426,7 @@ function cancelRename(){editEscaleOld=null;editVoyOld=null;render();}
 function del(k,i){if(!Array.isArray(D[k]))return;i=+i;if(i<0||i>=D[k].length)return;D._tomb=D._tomb||[];D._tomb.push(k+'|'+JSON.stringify(D[k][i]));if(D._tomb.length>500)D._tomb=D._tomb.slice(-500);D[k].splice(i,1);save();}
 function addTab(){let cm=+val('tab_cm'),l=+val('tab_l');if(isNaN(cm)||isNaN(l)){alert('Mets cm et litres');return;}D.tank6.push({cm,l});D.tank6.sort((a,b)=>a.cm-b.cm);save();}
 function pickCombo(inp,val){let i=document.getElementById(inp);if(i){i.value=val;try{i.dispatchEvent(new Event('change',{bubbles:true}));}catch(e){}}let l=document.getElementById(inp+'_list');if(l)l.hidden=true;}
+document.addEventListener('click',function(e){if(!e.target.closest||!e.target.closest('.combo'))document.querySelectorAll('.clist').forEach(c=>c.hidden=true);});
 function toggleCombo(listId){document.querySelectorAll('.clist').forEach(c=>{if(c.id!==listId)c.hidden=true;});let l=document.getElementById(listId);if(l)l.hidden=!l.hidden;}
 function showCombo(listId){document.querySelectorAll('.clist').forEach(c=>{if(c.id!==listId)c.hidden=true;});let l=document.getElementById(listId);if(l){l.hidden=false;[...l.children].forEach(c=>c.style.display='');}} function filterCombo(inp,listId){let i=document.getElementById(inp),l=document.getElementById(listId);if(!i||!l)return;l.hidden=false;let q=i.value.toLowerCase();[...l.children].forEach(c=>{c.style.display=c.textContent.toLowerCase().includes(q)?'':'none';});}
 function pickEscale(inp,sel){let s2=document.getElementById(sel),i=document.getElementById(inp);if(s2&&i&&s2.value)i.value=s2.value;}
@@ -310,17 +445,19 @@ function editBal(idx){let x=D.bal[idx];if(!x)return;editBalIdx=idx;editBalEscale
 function addBal(){let o={d:val('b_d'),escale:editBalIdx>=0?editBalEscale:(D.escale||''),b:val('b_b'),a:val('b_a')};if(editBalIdx>=0){D.bal[editBalIdx]=o;editBalIdx=-1;}else D.bal.push(o);D.bal.sort((a,b)=>a.d.localeCompare(b.d));save();}
 function editTrav(idx){let x=D.trav[idx];if(!x)return;editTravIdx=idx;render();let d=document.getElementById('t_d'),l=document.getElementById('t_escale'),m=document.getElementById('t_m'),t=document.getElementById('t_t');if(d)d.value=x.d||'';if(l)l.value=x.escale||'';if(m)m.value=x.mach||'';if(t)t.value=x.t||'';let el=document.getElementById('trav');if(el&&el.scrollIntoView)el.scrollIntoView();}
 function insertHeureTrav(v){let t=document.getElementById('t_t');if(!t||!v)return;let h=v.replace(':','H')+' - ';let txt=t.value;if(txt&&!txt.endsWith('\n'))txt+=/à\s*$/.test(txt)?' ':'\n';t.value=txt+h;let p=document.getElementById('t_hpick');if(p)p.value='';t.focus();}
-function addTrav(){let _d=new Date(),_iso=_d.getFullYear()+'-'+String(_d.getMonth()+1).padStart(2,'0')+'-'+String(_d.getDate()).padStart(2,'0');let o={d:val('t_d')||(editTravIdx>=0?D.trav[editTravIdx].d:_iso),escale:editTravIdx>=0?D.trav[editTravIdx].escale:(D.escale||''),mach:val('t_m'),h:editTravIdx>=0?(D.trav[editTravIdx].h||''):'',t:val('t_t')};if(editTravIdx>=0){D.trav[editTravIdx]=o;editTravIdx=-1;}else D.trav.push(o);save();}
+function escEquipMemo(n){n=String(n||'').trim();if(!n||D.mach.some(m=>m.n===n))return;if(!Array.isArray(D.equipExtra))D.equipExtra=[];if(D.equipExtra.indexOf(n)>=0)return;D.equipExtra.push(n);try{localStorage.setItem(KEY,JSON.stringify(D));localStorage.setItem('baltic_backup',JSON.stringify(D))}catch(e){}if(window.__queueSyncBaltic)window.__queueSyncBaltic();let l=document.getElementById('t_m_list');if(l){let d=document.createElement('div');d.style.cssText='display:flex;justify-content:space-between;align-items:center';d.innerHTML='<span style="flex:1"></span><span title="Supprimer ce nom" style="color:#e74c3c;font-weight:bold;padding:0 8px;cursor:pointer">✕</span>';d.children[0].textContent=n;d.children[0].onclick=function(){pickCombo('t_m',n)};d.children[1].onclick=function(ev){ev.stopPropagation();escEquipDelNom(n)};l.appendChild(d)}}
+function escEquipDelNom(n){if(!Array.isArray(D.equipExtra))return;D.equipExtra=D.equipExtra.filter(x=>x!==n);save();}
+function addTrav(){let _d=mgNow(),_iso=_d.getFullYear()+'-'+String(_d.getMonth()+1).padStart(2,'0')+'-'+String(_d.getDate()).padStart(2,'0');let o={d:val('t_d')||(editTravIdx>=0?D.trav[editTravIdx].d:_iso),escale:editTravIdx>=0?D.trav[editTravIdx].escale:(D.escale||''),mach:val('t_m'),h:editTravIdx>=0?(D.trav[editTravIdx].h||''):'',t:val('t_t')};if(editTravIdx>=0){D.trav[editTravIdx]=o;editTravIdx=-1;}else D.trav.push(o);if(o.mach&&!D.mach.some(m=>m.n===o.mach)){if(!Array.isArray(D.equipExtra))D.equipExtra=[];if(D.equipExtra.indexOf(o.mach)<0)D.equipExtra.push(o.mach)}save();}
 function toggleMach(i){selMach=selMach===i?-1:i;render();}
 function addTache(i){let n=val('t_n');if(!n){alert('Nom de la tâche ?');return;}let u=val('t_interUnit')||'h';D.mach[i].taches.push({n:n,dern:u==='j'?0:(+val('t_dern')||0),dernDate:u==='j'?val('t_dern'):'',inter:+val('t_inter')||0,interUnit:u});save();}
 function delTache(i,j){D.mach[i].taches.splice(j,1);save();}
-function faitTache(i,j){let m=D.mach[i],t=m.taches[j];let _d=new Date(),_iso=_d.getFullYear()+'-'+String(_d.getMonth()+1).padStart(2,'0')+'-'+String(_d.getDate()).padStart(2,'0');if(t.interUnit==='j')t.dernDate=_iso;else t.dern=m.horo;m.histo=m.histo||[];let d=new Date(),iso=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');m.histo.push({n:t.n,horo:m.horo,d:iso});save();}
+function faitTache(i,j){let m=D.mach[i],t=m.taches[j];let _d=mgNow(),_iso=_d.getFullYear()+'-'+String(_d.getMonth()+1).padStart(2,'0')+'-'+String(_d.getDate()).padStart(2,'0');if(t.interUnit==='j')t.dernDate=_iso;else t.dern=m.horo;m.histo=m.histo||[];let d=mgNow(),iso=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');m.histo.push({n:t.n,horo:m.horo,d:iso});let _h=String(d.getHours()).padStart(2,'0')+'H'+String(d.getMinutes()).padStart(2,'0');horoVersTrav(m.n,t.n,iso,_h);save();}
 function delHisto(i,k){D.mach[i].histo.splice(k,1);save();}
 function editMach(idx){let x=D.mach[idx];if(!x)return;editMachIdx=idx;render();setVal('m_n',x.n);setVal('m_unit',x.unit||'h');let _mh=document.getElementById('m_horo');if(_mh)_mh.type=x.unit==='j'?'date':'number';setVal('m_horo',x.unit==='j'?(x.horoDate||''):x.horo);let f=document.getElementById('m_n');if(f){f.scrollIntoView({block:'center'});f.focus();if(f.select)f.select();}}
-function addMach(){let _u=val('m_unit')||'h';let o={n:val('m_n'),unit:_u,horo:_u==='j'?(editMachIdx>=0?(D.mach[editMachIdx].horo||0):0):(+val('m_horo')||0),horoDate:_u==='j'?val('m_horo'):''};if(!o.n){alert('Nom de l\'équipement ?');return;}if(editMachIdx>=0){D.mach[editMachIdx]=Object.assign({},D.mach[editMachIdx],o);editMachIdx=-1;}else{o.taches=[];D.mach.push(o);}save();}
+function addMach(){let _u=val('m_unit')||'h';let o={n:val('m_n'),unit:_u,horo:_u==='j'?(editMachIdx>=0?(D.mach[editMachIdx].horo||0):0):(+val('m_horo')||0),horoDate:_u==='j'?val('m_horo'):''};if(!o.n){alert('Nom de l\'équipement ?');return;}if(editMachIdx>=0){let _ancien=D.mach[editMachIdx].n;D.mach[editMachIdx]=Object.assign({},D.mach[editMachIdx],o);editMachIdx=-1;if(_ancien&&o.n&&_ancien!==o.n){try{let s=(D.rel2&&D.rel2[0])||null;if(s){let i=(s.equipements||[]).indexOf(_ancien);if(i>=0)s.equipements[i]=o.n;if(s.assoc&&s.assoc[_ancien]){s.assoc[o.n]=s.assoc[_ancien];delete s.assoc[_ancien]}if(s.valeurs&&s.valeurs[_ancien]){s.valeurs[o.n]=s.valeurs[_ancien];delete s.valeurs[_ancien]}if(Array.isArray(s.relActifs)){let _ri=s.relActifs.indexOf(_ancien);if(_ri>=0)s.relActifs[_ri]=o.n}(s.hist||[]).forEach(h=>{if(h&&h.valeurs&&h.valeurs[_ancien]){h.valeurs[o.n]=h.valeurs[_ancien];delete h.valeurs[_ancien]}if(h&&h.equip===_ancien)h.equip=o.n})}if(typeof relSelEquip!=='undefined'&&relSelEquip===_ancien)relSelEquip=o.n;if(typeof relAssocEquip!=='undefined'&&relAssocEquip===_ancien)relAssocEquip=o.n}catch(e){}try{((D.stock2&&D.stock2.pieces)||[]).forEach(p=>{if(p.eq===_ancien)p.eq=o.n});((D.stock2&&D.stock2.moves)||[]).forEach(m=>{if(m.eq===_ancien)m.eq=o.n})}catch(e){}(D.trav||[]).forEach(x=>{if(x.mach===_ancien)x.mach=o.n})}}else{o.taches=[];D.mach.push(o);}save();}
 function syncEscaleEnCours(){let cur=[...D.escales].filter(e=>!e.fin).sort((a,b)=>(a.debut||'').localeCompare(b.debut||''));D.escale=cur.length?cur[cur.length-1].escale:'';}
 function addEscale(){if(editEscaleIdx<0&&D.escales.some(e=>!e.fin)){alert('Une escale est encore en cours.');return;}let escale=val('es_escale').trim(),debut=val('es_deb');if(!escale){alert('Nom de la ville ?');return;}if(!debut){alert('Date de début ?');return;}if(editEscaleIdx>=0){D.escales[editEscaleIdx].escale=escale;D.escales[editEscaleIdx].debut=debut;editEscaleIdx=-1;}else D.escales.push({escale:escale,debut:debut,fin:''});syncEscaleEnCours();save();}
-function finirEscale(i){let x=D.escales[i];if(!x||x.fin)return;let d=new Date(),auj=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(auj<x.debut){alert('La date de fin est avant le début.');return;}x.fin=auj;syncEscaleEnCours();save();}
+function finirEscale(i){let x=D.escales[i];if(!x||x.fin)return;let d=mgNow(),auj=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(auj<x.debut){alert('La date de fin est avant le début.');return;}x.fin=auj;syncEscaleEnCours();save();}
 function editEscale(idx){let x=D.escales[idx];if(!x)return;editEscaleIdx=idx;render();setVal('es_escale',x.escale);setVal('es_deb',x.debut);let el=document.getElementById('trav');if(el&&el.scrollIntoView)el.scrollIntoView();}
 function delEscale(i){if(i<0||i>=D.escales.length)return;D.escales.splice(i,1);syncEscaleEnCours();save();}
 function pickDate(id){let el=document.getElementById(id);if(!el)return;try{if(el.showPicker)el.showPicker();else el.focus();}catch(e){el.focus();}}
@@ -329,7 +466,7 @@ let SETTINGS=JSON.parse(localStorage.getItem('baltic_settings')||'null')||{ship:
 function applySettings(){document.title='JOURNAL MACHINE — '+SETTINGS.ship;document.getElementById('shipTitle').textContent=SETTINGS.ship;let tb=document.getElementById('themeBtn');if(tb)tb.textContent=SETTINGS.theme==='sombre'?'☀️':'🌙';document.body.classList.toggle('dark',SETTINGS.theme==='sombre');try{let f=document.getElementById('releveFrame');if(f&&f.contentDocument&&f.contentDocument.body)f.contentDocument.body.classList.toggle('dark',SETTINGS.theme==='sombre');}catch(e){}}function saveSettings(){localStorage.setItem('baltic_settings',JSON.stringify(SETTINGS));applySettings();if(window.__queueSyncBaltic)window.__queueSyncBaltic();}
 function toggleTheme(){SETTINGS.theme=SETTINGS.theme==='sombre'?'clair':'sombre';saveSettings();}
 function renameShip(){let n=prompt('Nom du navire :',SETTINGS.ship);if(n&&n.trim()){SETTINGS.ship=n.trim();saveSettings();}}
-function tick(){let d=new Date();let jour=fmt(d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'));let heure=d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});let el=document.getElementById('clock');if(el)el.innerHTML=jour.charAt(0).toUpperCase()+jour.slice(1)+'<small>'+heure+'</small>';}
+function tick(){let d=mgNow();let jour=fmt(d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'));let heure=d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});let el=document.getElementById('clock');if(el)el.innerHTML=jour.charAt(0).toUpperCase()+jour.slice(1)+'<small>'+heure+'</small>';}
 applySettings();
 let robOpen={gas:true,eau:true};function toggleRob(k){robOpen[k]=!robOpen[k];let el=document.getElementById(k);if(el)el.classList.toggle('hidden',!robOpen[k]);let b=document.getElementById(k==='gas'?'robBtnGas':'robBtnEau');if(b)b.textContent=(robOpen[k]?'▼ ':'▶ ')+(k==='gas'?'Gasoil+Huile':'Eau douce');}
 function goTab(t){document.querySelectorAll('nav button[data-t]').forEach(x=>x.classList.remove('on'));let b=document.querySelector('nav button[data-t="'+t+'"]');if(b)b.classList.add('on');document.querySelectorAll('main section').forEach(s2=>s2.classList.add('hidden'));let el=document.getElementById(t);if(el)el.classList.remove('hidden');if(t==='releve2'&&window.relGo)relGo('quart');if(t==='gas'){let rm=document.getElementById('robmenu');if(rm)rm.classList.remove('hidden');let g2=document.getElementById('gas');if(g2)g2.classList.toggle('hidden',!robOpen.gas);let e2=document.getElementById('eau');if(e2)e2.classList.toggle('hidden',!robOpen.eau);}}
@@ -354,7 +491,7 @@ window.__syncNowBaltic=function(){return false};
 <script type="text/plain" data-vault-deferred="1">
 (function(){
 var MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
-function prev(){var n=new Date();return new Date(n.getFullYear(),n.getMonth()-1,1)}
+function prev(){var n=mgNow();return new Date(n.getFullYear(),n.getMonth()-1,1)}
 function key(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")}
 function esc(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function inFr(s,d){var p=String(s||"").split("/");return p.length===3&&+p[1]===d.getMonth()+1&&+p[2]===d.getFullYear()}
@@ -371,7 +508,7 @@ function table(title,rows,cols){
 function finMoisRows(Dd,onlyKey){
  var MOIS2=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
  var all=(Dd.horoJour||[]).slice().sort(function(a,b){return a.d<b.d?-1:1});
- var now=new Date(),cur=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0");
+ var now=mgNow(),cur=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0");
  var keys={}; all.forEach(function(r){var k=String(r.d||"").slice(0,7); if(/^\d{4}-\d{2}$/.test(k))keys[k]=1});
  keys[cur]=1; if(onlyKey)keys={}; if(onlyKey)keys[onlyKey]=1;
  return Object.keys(keys).sort().reverse().flatMap(function(k){
@@ -399,7 +536,7 @@ function finMoisTable(Dd,onlyKey,border){
  var rows=finMoisRows(Dd,onlyKey);
  if(!border&&!onlyKey){
   var MOIS3=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
-  var pn=new Date(),pd=new Date(pn.getFullYear(),pn.getMonth()-1,1),pl=MOIS3[pd.getMonth()]+" "+pd.getFullYear();
+  var pn=mgNow(),pd=new Date(pn.getFullYear(),pn.getMonth()-1,1),pl=MOIS3[pd.getMonth()]+" "+pd.getFullYear();
   rows=rows.filter(function(r){return r.mois===pl});
   var hh="<button style='width:100%;text-align:left;font-size:18px;font-weight:700;padding:14px 4px;background:transparent;border:0;cursor:pointer;color:inherit' onclick=\"this.nextElementSibling.classList.toggle('hidden')\">▸ "+esc(pl)+"</button>";
   hh+="<div class='hidden'><div style='overflow-x:auto'><table><tr><th>Équipement</th><th>Début du mois</th><th>Fin du mois</th><th>Marche du mois</th></tr>";
@@ -586,7 +723,7 @@ function init(){
   document.querySelectorAll("main section").forEach(function(x){x.classList.add("hidden")});
   sec.classList.remove("hidden");
  };
- var n=new Date(),d=prev();
+ var n=mgNow(),d=prev();
  if(localStorage.getItem("cq_monthly_pdf_done")!==key(d)){
   var iv=setInterval(function(){
    var lock=document.getElementById("pinLock");
@@ -604,7 +741,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 
 (function(){
 function esc(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
-function today(){var n=new Date();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0")}
+function today(){var n=mgNow();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0")}
 function data(){if(!Array.isArray(D.horoJour))D.horoJour=[];return D.horoJour}
 function sorted(){return data().slice().sort(function(a,b){return a.d<b.d?-1:1})}
 function duree(list,i,name){
@@ -716,7 +853,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 (function(){
 var MOIS=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 function esc(x){return String(x==null?"":x).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
-function curKey(){var n=new Date();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")}
+function curKey(){var n=mgNow();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")}
 function mkey(s){return String(s||"").slice(0,7)}
 function label(k){var p=k.split("-");return MOIS[+p[1]-1]+" "+p[0]}
 function months(rows,field){
@@ -784,7 +921,7 @@ function openPrint(title,body){
 function finMoisRows(Dd,onlyKey){
  var MOIS2=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
  var all=(Dd.horoJour||[]).slice().sort(function(a,b){return a.d<b.d?-1:1});
- var now=new Date(),cur=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0");
+ var now=mgNow(),cur=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0");
  var keys={}; all.forEach(function(r){var k=String(r.d||"").slice(0,7); if(/^\d{4}-\d{2}$/.test(k))keys[k]=1});
  keys[cur]=1; if(onlyKey)keys={}; if(onlyKey)keys[onlyKey]=1;
  return Object.keys(keys).sort().reverse().flatMap(function(k){
@@ -812,7 +949,7 @@ function finMoisTable(Dd,onlyKey,border){
  var rows=finMoisRows(Dd,onlyKey);
  if(!border&&!onlyKey){
   var MOIS3=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
-  var pn=new Date(),pd=new Date(pn.getFullYear(),pn.getMonth()-1,1),pl=MOIS3[pd.getMonth()]+" "+pd.getFullYear();
+  var pn=mgNow(),pd=new Date(pn.getFullYear(),pn.getMonth()-1,1),pl=MOIS3[pd.getMonth()]+" "+pd.getFullYear();
   rows=rows.filter(function(r){return r.mois===pl});
   var hh="<button style='width:100%;text-align:left;font-size:18px;font-weight:700;padding:14px 4px;background:transparent;border:0;cursor:pointer;color:inherit' onclick=\"this.nextElementSibling.classList.toggle('hidden')\">▸ "+esc(pl)+"</button>";
   hh+="<div class='hidden'><div style='overflow-x:auto'><table><tr><th>Équipement</th><th>Début du mois</th><th>Fin du mois</th><th>Marche du mois</th></tr>";
@@ -951,11 +1088,11 @@ pinEl.addEventListener("keydown",function(e){if(e.key==="Enter")unlock()});
 
 document.getElementById("vaultBackup").addEventListener("click",function(){
  var data=snapshot();
- var payload={type:"sauvegarde-complete-journal",date:(function(){var n=new Date();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0")+" "+String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")+":"+String(n.getSeconds()).padStart(2,"0")})()};
+ var payload={type:"sauvegarde-complete-journal",date:(function(){var n=mgNow();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0")+" "+String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0")+":"+String(n.getSeconds()).padStart(2,"0")})()};
  payload["da"+"ta"]=data;
  var blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
  var a=document.createElement("a");a.href=URL.createObjectURL(blob);
- a.download="sauvegarde-complete-"+(function(){var n=new Date();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0")})()+".json";
+ a.download="sauvegarde-complete-"+(function(){var n=mgNow();return n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0")})()+".json";
  a.click();setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
 });
 var restoreFile=document.getElementById("vaultRestoreFile");
@@ -1176,10 +1313,10 @@ setInterval(function(){
 
 <script>
 (function(){
-function mergeDoc(d){
+function mergeDoc(d,stockOnly){
  if(!d)return;
  d.querySelectorAll('table').forEach(function(tab){
-  if(tab.closest('#gas,#eau,#robmenu,#mach'))return;
+  if(stockOnly?!tab.closest('#stock2'):tab.closest('#gas,#eau,#robmenu,#mach,#stock2'))return;
   var rows=Array.prototype.slice.call(tab.querySelectorAll('tbody tr'));
   if(rows.length<2)return;
   var counts=rows.map(function(r){return r.children.length});
@@ -1207,6 +1344,7 @@ function mergeDoc(d){
   }
  });
 }
+window.__mergeDoc=mergeDoc;
 function fix(){
  mergeDoc(document);
 }
@@ -1236,6 +1374,7 @@ setInterval(function(){document.querySelectorAll('iframe').forEach(function(f){t
 function fixDoc(d){
  if(!d)return;
  d.querySelectorAll('button').forEach(function(b){
+  if(b.closest&&b.closest('#stock2'))return;
   var title=(b.getAttribute('title')||'').toLowerCase();
   var oc=(b.getAttribute('onclick')||'').toLowerCase();
   var txt=(b.textContent||'').trim();
@@ -1262,23 +1401,25 @@ function fixDoc(d){
   b.style.setProperty('font-size','11px','important');
  });
 }
+window.__fixDoc=fixDoc;
 setInterval(function(){fixDoc(document);document.querySelectorAll('iframe').forEach(function(f){try{fixDoc(f.contentDocument)}catch(e){}})},600);
 })();
 </script><script>(function(){try{if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})});if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})})}catch(e){}})();</script><script>(function(){setInterval(function(){var p=document.getElementById('syncPill');if(!p)return;var rev=localStorage.getItem('baltic_baseRev')||'0';var base=p.textContent.replace(/ · n°\d+$/,'');if(base.indexOf('Synchronisé')>=0)p.textContent=base+' · n°'+rev},800)})();</script><script>(function(){setInterval(function(){
  document.querySelectorAll('span,div').forEach(function(e){if(e.children.length===0&&/^v\d+$/.test((e.textContent||'').trim()))e.style.display='none'});
  document.querySelectorAll('button').forEach(function(b){var tx=(b.textContent||'').trim();if(tx.indexOf('Verrouiller')>=0){b.textContent='🔒';b.title='Verrouiller';b.style.setProperty('padding','1px 5px','important');b.style.setProperty('font-size','11px','important');b.style.setProperty('width','auto','important');b.style.setProperty('border-radius','6px','important')}});
  var p=document.getElementById('syncPill');if(p){var tx=p.textContent;var col='#22c55e';if(tx.indexOf('Hors ligne')>=0||tx.indexOf('Erreur')>=0)col='#ef4444';else if(tx.indexOf('Connexion')>=0||tx.indexOf('connecté')>=0)col='#f59e0b';p.textContent='';p.title='Synchro n°'+(localStorage.getItem('baltic_baseRev')||'0');p.style.setProperty('width','10px','important');p.style.setProperty('height','10px','important');p.style.setProperty('min-width','10px','important');p.style.setProperty('padding','0','important');p.style.setProperty('border-radius','50%','important');p.style.setProperty('background',col,'important');p.style.setProperty('font-size','0','important')}
-},500)})();</script><script>(function(){try{Object.keys(localStorage).forEach(function(k){if(k.toLowerCase().indexOf('stock')>=0)localStorage.removeItem(k)});if(window.D)delete D.__stock}catch(e){}})();</script><script>(function(){function tick2(){var el=document.getElementById('clock');if(!el)return;var d=new Date();var jour=(typeof fmtDH==='function')?fmtDH(fmtLocal(d)).slice(0,13):d.toLocaleDateString('fr-FR');var heure=d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});el.style.cssText='width:200px;min-width:200px;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums';el.innerHTML=jour.charAt(0).toUpperCase()+jour.slice(1)+'<small style="display:block">'+heure+'</small>'}setInterval(tick2,500);tick2()})();</script><script>
+},500)})();</script><script>(function(){try{Object.keys(localStorage).forEach(function(k){if(k.toLowerCase().indexOf('stock')>=0)localStorage.removeItem(k)});if(window.D)delete D.__stock}catch(e){}})();</script><script>(function(){function tick2(){var el=document.getElementById('clock');if(!el)return;var d=mgNow();var jour=(typeof fmtDH==='function')?fmtDH(fmtLocal(d)).slice(0,13):d.toLocaleDateString('fr-FR');var heure=d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit',second:'2-digit'});el.style.cssText='width:200px;min-width:200px;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums';el.innerHTML=jour.charAt(0).toUpperCase()+jour.slice(1)+'<small style="display:block">'+heure+'</small>'}setInterval(tick2,500);tick2()})();</script><script>
 (function(){
 var editIdx=-1,tab='dash',query='',magSel='',histType='Tous',histEdit=-1;
 function S(){if(typeof D==='undefined'||!D)return null;if(!D.stock2||typeof D.stock2!=='object')D.stock2={pieces:[],moves:[]};if(!Array.isArray(D.stock2.pieces))D.stock2.pieces=[];if(!Array.isArray(D.stock2.moves))D.stock2.moves=[];if(!Array.isArray(D.stock2.magasins))D.stock2.magasins=[];return D.stock2}
+function eqSame(a,b){a=String(a||'').trim();b=String(b||'').trim();if(a===b)return true;var g=function(x){return /AE\s*[12](\b|[^0-9])/i.test(x)};return g(a)&&g(b)}
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
 function val(id){var e=document.getElementById(id);return e?e.value.trim():''}
-function icons(i){return '<button title="Modifier" onclick="stock2Edit('+i+')" style="background:transparent;border:none;padding:1px 2px;font-size:11px">✏️</button><button title="Supprimer" onclick="stock2Del('+i+')" style="background:transparent;border:none;padding:1px 2px;font-size:11px;filter:sepia(1) saturate(6) hue-rotate(-18deg)">🗑️</button>'}
+function icons(i){return '<button title="Modifier" onclick="stock2Edit('+i+')" style="background:transparent;border:none;box-shadow:none;padding:1px 2px;font-size:11px"><span style="font-size:11px;line-height:1">✏️</span></button><button title="Supprimer" onclick="stock2Del('+i+')" style="background:transparent;border:none;box-shadow:none;padding:4px 8px"><svg width="18" height="18" viewBox="0 0 24 24" fill="#ff8c00"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/></svg></button>'}
 function match(p){if(!query)return true;var q=query.toLowerCase();return [p.eq,p.piece,p.marque,p.ref,p.magasin,p.empl].join(' ').toLowerCase().indexOf(q)>=0}
 window.stock2Filter=function(v){query=v;tab='pieces';stock2Render(true)};
 window.stock2AddMag=function(){var s=S();var v=val('mag_new');if(!v)return;if(s.magasins.indexOf(v)<0)s.magasins.push(v);magSel=v;if(window.save)save();stock2Render(true)};
-function clk(v){return '<span onclick="stock2Filter(this.textContent)" style="cursor:pointer;text-decoration:underline">'+esc(v)+'</span>'}
+function clk(v){return '<span onclick="stock2Filter(this.textContent)" style="cursor:pointer">'+esc(v)+'</span>'}
 window.stock2HistType=function(v){histType=v;stock2Render(true)};
 window.stock2HistEdit=function(i){histEdit=i;stock2Render(true);
  var m=S().moves[i];if(!m)return;
@@ -1312,7 +1453,7 @@ window.stock2Render=function(force){
  var body='';
  if(tab==='edit'){
   body='<div class="card"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px">'
-  +'<label>Equipement<input id="st_eq" style="width:100%"></label><label>Pièce<input id="st_piece" style="width:100%"></label>'
+  + '<datalist id="dl_eq_horo">'+((typeof D!=='undefined'&&D.mach)||[]).map(function(m){return '<option value="'+esc(m.n)+'">'}).join('')+'</datalist>'+'<label>Equipement<input id="st_eq" list="dl_eq_horo" style="width:100%"></label><label>Pièce<input id="st_piece" style="width:100%"></label>'
   +'<label>Marque<input id="st_marque" style="width:100%"></label><label>Référence<input id="st_ref" style="width:100%"></label>'
   +'<label>Quantité<input id="st_qte" type="number" style="width:100%"></label>'
   +'<label>Unité<select id="st_unite" style="width:100%"><option>PIECE</option><option>KG</option><option>LITRE</option></select></label>'
@@ -1328,10 +1469,10 @@ window.stock2Render=function(force){
    agroups[k].qte+=Number(p.qte)||0;
    agroups[k].detail.push(p.magasin+(p.empl?' '+p.empl:'')+' : '+(Number(p.qte)||0));
   });
-  var alerts=aorder.map(function(k){return agroups[k]}).filter(function(g){return Number(g.p.seuil)>0&&g.qte<Number(g.p.seuil)});
+  var alerts=aorder.map(function(k){var g=agroups[k];g.seuilEff=Number(g.p.seuil)>0?Number(g.p.seuil):5;return g}).filter(function(g){return g.qte<g.seuilEff});
   body='<div class="card"><input id="st_search" placeholder="Recherche" value="'+esc(query)+'" oninput="stock2Search(this.value)" style="width:100%">'
   +(query?'<div>'+s.pieces.filter(match).map(function(p){return '<div>'+esc(p.eq)+' — '+esc(p.piece)+' · '+esc(p.marque)+' · '+esc(p.ref)+' : <b>'+esc(p.qte)+' '+esc(p.unite)+'</b> · '+esc(p.magasin)+' '+esc(p.empl)+'</div>'}).join('')+'</div>':'')
-  +'<h2>⚠️ Alerte seuil</h2>'+(alerts.length?alerts.map(function(x){return '<div>'+esc(x.p.eq)+' — '+esc(x.p.piece)+' : <b>'+x.qte+' '+esc(x.p.unite)+'</b> (seuil '+esc(x.p.seuil)+') · '+x.detail.map(esc).join(' · ')+'</div>'}).join(''):'<div>Aucune pièce sous le seuil.</div>')+'</div>';
+  +'<h2>⚠️ Alerte seuil</h2>'+(alerts.length?alerts.map(function(x){return '<div>'+esc(x.p.eq)+' — '+esc(x.p.piece)+' : <b>'+x.qte+' '+esc(x.p.unite)+'</b> (seuil '+esc(x.seuilEff)+') · '+x.detail.map(esc).join(' · ')+'</div>'}).join(''):'<div>Aucune pièce sous le seuil.</div>')+'</div>';
  }else if(tab==='pieces'){
   var groups={};var order=[];
   s.pieces.forEach(function(p,i){if(!match(p))return;
@@ -1341,12 +1482,13 @@ window.stock2Render=function(force){
    groups[k].detail.push(p.magasin+(p.empl?' / '+p.empl:'')+' : '+(Number(p.qte)||0));if(groups[k].mags.indexOf(p.magasin)<0)groups[k].mags.push(p.magasin);
   });
   order.sort(function(a,b){return (groups[a].p.eq+' '+groups[a].p.piece).localeCompare(groups[b].p.eq+' '+groups[b].p.piece)});
-  var lastEq=null;
+  var lastEq=null,lastDate=null;
   var rows=order.map(function(k){var g=groups[k],p=g.p;
    var eqShow=(p.eq===lastEq)?'':clk(p.eq);lastEq=p.eq;
-   return '<tr><td>'+esc(fmtDH(p.dateheure))+'</td><td>'+eqShow+'</td><td>'+esc(p.piece)+'</td><td>'+clk(p.marque)+'</td><td>'+clk(p.ref)+'</td><td><b>'+g.qte+'</b></td><td>'+esc(p.unite)+'</td><td>'+esc(p.pu)+'</td><td>'+(g.mags&&g.mags.length>1?g.detail.map(esc).join('<br>'):esc(p.magasin))+'</td><td>'+esc(p.empl)+'</td><td>'+icons(g.i)+'</td></tr>'}).join('');
+   var dShow=fmtDOnly(p.dateheure);if(dShow===lastDate)dShow='';else lastDate=dShow;
+   return '<tr><td>'+esc(dShow)+'</td><td>'+eqShow+'</td><td>'+esc(p.piece)+'</td><td>'+clk(p.marque)+'</td><td>'+clk(p.ref)+'</td><td><b>'+g.qte+'</b></td><td>'+esc(p.unite)+'</td><td>'+esc(p.pu)+'</td><td>'+(g.mags&&g.mags.length>1?g.detail.map(esc).join('<br>'):esc(p.magasin))+'</td><td>'+esc(p.empl)+'</td><td>'+icons(g.i)+'</td></tr>'}).join('');
   body='<div class="card"><input id="st_search" placeholder="Recherche" value="'+esc(query)+'" oninput="stock2Search(this.value)" style="width:100%">'
-  +'<table style="width:100%"><tr><th>Date et heure</th><th>Equipement</th><th>Pièce</th><th>Marque</th><th>Référence</th><th>Quantité</th><th>Unité</th><th>PU</th><th>Magasin</th><th>Emplacement</th><th>Action</th></tr>'+rows+'</table></div>';
+  +'<table style="width:100%"><tr><th>Date</th><th>Equipement</th><th>Pièce</th><th>Marque</th><th>Référence</th><th>Quantité</th><th>Unité</th><th>PU</th><th>Magasin</th><th>Emplacement</th><th>Action</th></tr>'+rows+'</table></div>';
  }else if(tab==='magasin'){
   var mags=[...new Set((s.magasins||[]).concat(s.pieces.map(function(p){return p.magasin})).filter(Boolean))];
   if(!magSel&&mags.length)magSel=mags[0];
@@ -1360,14 +1502,14 @@ window.stock2Render=function(force){
  }else if(tab==='mouv'||tab==='transfert'){
   var dl=function(id,key){var vs=[...new Set(s.pieces.map(function(x){return x[key]}).filter(Boolean))];return '<datalist id="'+id+'">'+vs.map(function(v){return '<option value="'+esc(v)+'">'}).join('')+'</datalist>'};
   var magAll=[...new Set((s.magasins||[]).concat(s.pieces.map(function(x){return x.magasin})).filter(Boolean))];
-  var lists=dl('dl_eq','eq')+'<datalist id="dl_piece"></datalist><datalist id="dl_marque"></datalist><datalist id="dl_ref"></datalist><datalist id="dl_empl"></datalist>'
-   +'<datalist id="dl_mag">'+magAll.map(function(v){return '<option value="'+esc(v)+'">'}).join('')+'</datalist>'
+  var lists='<datalist id="dl_eq">'+[...new Set(((typeof D!=='undefined'&&D.mach)||[]).map(function(m){return m.n}).filter(Boolean))].map(function(v){return '<option value="'+esc(v)+'">'}).join('')+'</datalist>'+'<datalist id="dl_piece"></datalist><datalist id="dl_marque"></datalist><datalist id="dl_ref"></datalist><datalist id="dl_empl"></datalist>'
+   +'<datalist id="dl_mag"></datalist>'
    +'<datalist id="dl_origine"></datalist>'
-   +'<datalist id="dl_dest"></datalist>';
+   +'<datalist id="dl_dest"></datalist><datalist id="dl_tiers"></datalist>';
   if(tab==='mouv'){
-  var now=new Date();var dt=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');var ht=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
+  var now=mgNow();var dt=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');var ht=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');
   body='<div class="card">'+lists+'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px">'
-  +'<label>Date<input id="mv_date" readonly value="'+fmtDOnly(dt+' '+ht)+'" style="width:100%"></label><label>Heure<input id="mv_heure" readonly value="'+ht+'" style="width:100%"></label>'
+  +'<label>Date<input id="mv_date" readonly value="'+fmtDOnly(dt+' '+ht)+'" style="width:100%"></label>'
   +'<label>Type de mouvement<select id="mv_type" onchange="stock2Type(this.value)" style="width:100%"><option>Entrée</option><option>Sortie</option></select></label>'
   +'<label>Equipement<input id="mv_eq" onchange="stock2Chain(\'mv\',\'eq\')" oninput="stock2Cascade(\'mv\')" onfocus="stock2Cascade(\'mv\')" list="dl_eq" style="width:100%"></label>'
   +'<label>Pièce<input id="mv_piece" onchange="stock2Chain(\'mv\',\'piece\')" oninput="stock2Cascade(\'mv\')" onfocus="stock2Cascade(\'mv\')" list="dl_piece" style="width:100%"></label>'
@@ -1379,12 +1521,12 @@ window.stock2Render=function(force){
   +'<label class="mv_entree">PU<input id="mv_pu" type="number" style="width:100%"></label>'
   +'<label class="mv_entree">Magasin<input id="mv_magasin" oninput="delete this.dataset.auto" onchange="stock2Chain(\'mv\',\'magasin\')" oninput="stock2Cascade(\'mv\')" onfocus="stock2Cascade(\'mv\')" list="dl_mag" style="width:100%"></label>'
   +'<label class="mv_entree">Emplacement<input id="mv_empl" oninput="delete this.dataset.auto" onchange="stock2Chain(\'mv\',\'empl\')" oninput="stock2Cascade(\'mv\')" onfocus="stock2Cascade(\'mv\')" list="dl_empl" style="width:100%"></label>'
-  +'<label><span id="mv_tiers_label">Fournisseur</span><input id="mv_tiers" style="width:100%"></label>'
+  +'<label><span id="mv_tiers_label">Fournisseur</span><input id="mv_tiers" list="dl_tiers" oninput="delete this.dataset.auto" onfocus="stock2Cascade(this.id.slice(0,2))" style="width:100%"></label>'
   +'</div><button class="add" onclick="stock2Move()">Enregistrer</button></div>';
  }else{
-  var now2=new Date();var dt2=now2.getFullYear()+'-'+String(now2.getMonth()+1).padStart(2,'0')+'-'+String(now2.getDate()).padStart(2,'0');var ht2=String(now2.getHours()).padStart(2,'0')+':'+String(now2.getMinutes()).padStart(2,'0');
+  var now2=mgNow();var dt2=now2.getFullYear()+'-'+String(now2.getMonth()+1).padStart(2,'0')+'-'+String(now2.getDate()).padStart(2,'0');var ht2=String(now2.getHours()).padStart(2,'0')+':'+String(now2.getMinutes()).padStart(2,'0');
   body='<div class="card">'+lists+'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px">'
-  +'<label>Date<input id="tr_date" readonly value="'+fmtDOnly(dt2+' '+ht2)+'" style="width:100%"></label><label>Heure<input id="tr_heure" readonly value="'+ht2+'" style="width:100%"></label>'
+  +'<label>Date<input id="tr_date" readonly value="'+fmtDOnly(dt2+' '+ht2)+'" style="width:100%"></label>'
   +'<label>Equipement<input id="tr_eq" onchange="stock2Chain(\'tr\',\'eq\')" oninput="stock2Cascade(\'tr\')" onfocus="stock2Cascade(\'tr\')" list="dl_eq" style="width:100%"></label>'
   +'<label>Pièce<input id="tr_piece" onchange="stock2Chain(\'tr\',\'piece\')" oninput="stock2Cascade(\'tr\')" onfocus="stock2Cascade(\'tr\')" list="dl_piece" style="width:100%"></label>'
   +'<label>Marque<input id="tr_marque" onchange="stock2Chain(\'tr\',\'marque\')" oninput="stock2Cascade(\'tr\')" onfocus="stock2Cascade(\'tr\')" list="dl_marque" style="width:100%"></label>'
@@ -1392,16 +1534,16 @@ window.stock2Render=function(force){
   +'<label>Quantité<input id="tr_qte" type="number" style="width:100%"></label>'
   +'<label>Unité<select id="tr_unite" style="width:100%"><option>PIECE</option><option>KG</option><option>LITRE</option></select></label>'
   +'<label>Magasin d\'origine<input id="tr_origine" onchange="stock2Chain(\'tr\',\'origine\')" oninput="stock2Cascade(\'tr\')" onfocus="stock2Cascade(\'tr\')" list="dl_origine" style="width:100%"></label>'
-  +'<label>Magasin de destination<input id="tr_dest" onfocus="stock2Cascade(\'tr\')" list="dl_dest" style="width:100%"></label>'
+  +'<label>Destination<input id="tr_dest" onfocus="stock2Cascade(\'tr\')" list="dl_dest" style="width:100%"></label>'
   +'</div><button class="add" onclick="stock2Transfer()">Enregistrer</button></div>';
  }
  }else if(tab==='hist'){
-  var hrows=s.moves.map(function(m,i){return {m:m,i:i}}).reverse().filter(function(x){return histType==='Tous'||x.m.type===histType}).map(function(x){var m=x.m;
-   return '<tr><td>'+esc(fmtDH(m.date))+'</td><td>'+esc(m.type)+'</td><td>'+clk(m.eq||'')+'</td><td>'+esc(m.piece)+'</td><td>'+clk(m.marque||'')+'</td><td>'+clk(m.ref||'')+'</td><td>'+esc(m.qte)+'</td><td>'+esc(m.unite||'')+'</td><td>'+esc(m.magasin||'')+'</td><td>'+esc(m.empl||'')+'</td><td><button title="Modifier" onclick="stock2HistEdit('+x.i+')" style="background:transparent;border:none;padding:1px 2px;font-size:11px">✏️</button><button title="Supprimer" onclick="stock2HistDel('+x.i+')" style="background:transparent;border:none;padding:1px 2px;font-size:11px;filter:sepia(1) saturate(6) hue-rotate(-18deg)">🗑️</button></td></tr>'}).join('');
+  var _lastD=null;var hrows=s.moves.map(function(m,i){return {m:m,i:i}}).reverse().filter(function(x){return histType==='Tous'||x.m.type===histType}).map(function(x){var m=x.m;
+   var _d=fmtDOnly(m.date);var _dShow=(_d===_lastD)?'':_d;_lastD=_d;return '<tr><td>'+esc(_dShow)+'</td><td>'+esc((m.date||'').slice(11,16))+'</td><td>'+esc(m.type)+'</td><td>'+clk(m.eq||'')+'</td><td>'+esc(m.piece)+'</td><td>'+clk(m.marque||'')+'</td><td>'+clk(m.ref||'')+'</td><td>'+esc(m.qte)+'</td><td>'+esc(m.unite||'')+'</td><td>'+esc(m.magasin||'')+'</td><td>'+esc(m.empl||'')+'</td><td><button title="Modifier" onclick="stock2HistEdit('+x.i+')" style="background:transparent;border:none;padding:1px 2px;font-size:11px">✏️</button><button title="Supprimer" onclick="stock2HistDel('+x.i+')" style="background:transparent;border:none;padding:1px 2px;font-size:11px;filter:sepia(1) saturate(6) hue-rotate(-18deg)">🗑️</button></td></tr>'}).join('');
   var hform=histEdit>=0?'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px;margin-bottom:8px">'
    +'<label>Date<input id="h_date" type="date" style="width:100%"></label><label>Heure<input id="h_heure" type="time" style="width:100%"></label>'
    +'<label>Mouvement<select id="h_type" style="width:100%"><option>Entrée</option><option>Sortie</option><option>Transfert</option></select></label>'
-   +'<label>Equipement<input id="h_eq" style="width:100%"></label><label>Pièces<input id="h_piece" style="width:100%"></label>'
+   + '<datalist id="dl_eq_horo">'+((typeof D!=='undefined'&&D.mach)||[]).map(function(m){return '<option value="'+esc(m.n)+'">'}).join('')+'</datalist>'+'<label>Equipement<input id="h_eq" list="dl_eq_horo" style="width:100%"></label><label>Pièces<input id="h_piece" style="width:100%"></label>'
    +'<label>Marque<input id="h_marque" style="width:100%"></label><label>Référence<input id="h_ref" style="width:100%"></label>'
    +'<label>Quantité<input id="h_qte" type="number" style="width:100%"></label>'
    +'<label>Unité<select id="h_unite" style="width:100%"><option>PIECE</option><option>KG</option><option>LITRE</option></select></label>'
@@ -1409,14 +1551,16 @@ window.stock2Render=function(force){
    +'</div><button class="add" onclick="stock2HistSave()">Enregistrer la modification</button>':'';
   body='<div class="card">'+hform+'<label>Mouvement<select onchange="stock2HistType(this.value)\" style="width:100%">'
   +['Tous','Entrée','Sortie','Transfert'].map(function(v){return '<option '+(v===histType?'selected':'')+'>'+v+'</option>'}).join('')+'</select></label>'
-  +'<table style="width:100%"><tr><th>Date et heure</th><th>Mouvement</th><th>Equipement</th><th>Pièces</th><th>Marque</th><th>Référence</th><th>Quantité</th><th>Unité</th><th>Magasin</th><th>Emplacement</th><th>Action</th></tr>'+hrows+'</table></div>';
+  +'<table style="width:100%"><tr><th>Date</th><th>Heure</th><th>Mouvement</th><th>Equipement</th><th>Pièces</th><th>Marque</th><th>Référence</th><th>Quantité</th><th>Unité</th><th>Magasin</th><th>Emplacement</th><th>Action</th></tr>'+hrows+'</table></div>';
  }else{
   body='<div class="card"></div>';
  }
- box.innerHTML=nav+body;
+ var navEl=box.querySelector('.stocknav'),bodyEl=document.getElementById('stock2body');
+ if(!navEl||!bodyEl){box.innerHTML=nav+'<div id="stock2body">'+body+'</div>'}
+ else{navEl.querySelectorAll('.stockmenu').forEach(function(b,i){b.classList.toggle('on',menus[i]&&tab===menus[i][0])});bodyEl.innerHTML=body}
 };
-window.stock2Save=function(){var s=S();if(!s)return;var now=new Date();
- var p={dateheure:nowStamp(),eq:val('st_eq'),piece:val('st_piece'),marque:val('st_marque'),ref:val('st_ref'),qte:Number(val('st_qte'))||0,unite:val('st_unite'),seuil:Number(val('st_seuil'))||0,pu:val('st_pu'),magasin:val('st_magasin'),empl:val('st_empl')};
+window.stock2Save=function(){var s=S();if(!s)return;var now=mgNow();
+ var p={dateheure:nowStamp(),eq:val('st_eq'),piece:val('st_piece'),marque:val('st_marque'),ref:val('st_ref'),qte:Number(val('st_qte'))||0,unite:val('st_unite'),seuil:val('st_seuil')===''?5:Number(val('st_seuil')),pu:val('st_pu'),magasin:val('st_magasin'),empl:val('st_empl')};
  if(!p.piece){alert('Écris la pièce.');return}
  if(editIdx>=0){p.dateheure=s.pieces[editIdx].dateheure||p.dateheure;s.pieces[editIdx]=p}else s.pieces.push(p);
  editIdx=-1;tab='pieces';if(window.save)save();stock2Render(true)};
@@ -1435,17 +1579,37 @@ window.stock2Cascade=function(prefix){
  var eq=val(P+'eq'),piece=val(P+'piece'),marque=val(P+'marque'),ref=val(P+'ref');
  var set=function(id,vs){var e=document.getElementById(id);if(e)e.innerHTML=[...new Set(vs.filter(Boolean))].map(function(v){return '<option value="'+esc(v)+'">'}).join('')};
  var f=function(cond){return s.pieces.filter(cond)};
- set('dl_piece',eq?f(function(x){return x.eq===eq}).map(function(x){return x.piece}):[]);
- set('dl_marque',(eq&&piece)?f(function(x){return x.eq===eq&&x.piece===piece}).map(function(x){return x.marque}):[]);
- set('dl_ref',(eq&&piece&&marque)?f(function(x){return x.eq===eq&&x.piece===piece&&x.marque===marque}).map(function(x){return x.ref}):[]);
+ set('dl_piece',eq?f(function(x){return eqSame(x.eq,eq)}).map(function(x){return x.piece}):[]);
+ set('dl_marque',(eq&&piece)?f(function(x){return eqSame(x.eq,eq)&&x.piece===piece}).map(function(x){return x.marque}):[]);
+ set('dl_ref',(eq&&piece&&marque)?f(function(x){return eqSame(x.eq,eq)&&x.piece===piece&&x.marque===marque}).map(function(x){return x.ref}):[]);
  var full=(eq&&piece&&marque&&ref);
- var match=full?f(function(x){return x.eq===eq&&x.piece===piece&&x.marque===marque&&x.ref===ref}):[];
+ var match=full?f(function(x){return eqSame(x.eq,eq)&&x.piece===piece&&x.marque===marque&&x.ref===ref}):[];
  if(prefix==='mv'){
   var magAll=[...new Set((s.magasins||[]).concat(s.pieces.map(function(x){return x.magasin})).filter(Boolean))];
-  set('dl_mag',magAll);
+  set('dl_mag',full?magAll:[]);
   var mag=val('mv_magasin');
-  if(full&&match.length)set('dl_empl',mag?match.filter(function(x){return x.magasin===mag}).map(function(x){return x.empl}):[]);
-  else set('dl_empl',mag?f(function(x){return x.magasin===mag}).map(function(x){return x.empl}):[]);
+  set('dl_empl',(full&&mag)?f(function(x){return x.magasin===mag}).map(function(x){return x.empl}):[]);
+  var tiers=document.getElementById('mv_tiers');
+  if(val('mv_type')==='Sortie'){
+   set('dl_tiers',(s.moves||[]).filter(function(m){return m.type==='Sortie'}).map(function(m){return m.detail}));
+   if(tiers&&tiers.dataset.auto){tiers.value='';delete tiers.dataset.auto}
+  }else{
+   var fournAll=s.pieces.map(function(x){return x.fournisseur})
+    .concat((s.moves||[]).filter(function(m){return m.type==='Entrée'}).map(function(m){return m.detail}));
+   set('dl_tiers',(full&&!match.length)?fournAll:[]);
+   if(tiers){
+    var fournMatch=[];
+    if(full&&match.length){
+     fournMatch=[...new Set(match.map(function(x){return x.fournisseur}).filter(Boolean))];
+     if(fournMatch.length!==1){
+      var mvMatch=(s.moves||[]).filter(function(m){return m.type==='Entrée'&&m.eq===eq&&m.piece===piece&&m.marque===marque&&m.ref===ref&&m.detail});
+      fournMatch=mvMatch.length?[mvMatch[mvMatch.length-1].detail]:fournMatch;
+     }
+    }
+    if(fournMatch.length===1&&(!tiers.value||tiers.dataset.auto)){tiers.value=fournMatch[0];tiers.dataset.auto='1'}
+    else if(!fournMatch.length&&tiers.dataset.auto){tiers.value='';delete tiers.dataset.auto}
+   }
+  }
  }else{
   set('dl_origine',full?match.map(function(x){return x.magasin}):[]);
   var orig=val('tr_origine');
@@ -1468,7 +1632,7 @@ window.stock2Auto=function(prefix){
  var ids=prefix==='mv'?{eq:'mv_eq',piece:'mv_piece',marque:'mv_marque',ref:'mv_ref',magasin:'mv_magasin',empl:'mv_empl',unite:'mv_unite'}
                      :{eq:'tr_eq',piece:'tr_piece',marque:'tr_marque',ref:'tr_ref',magasin:'tr_origine',unite:'tr_unite'};
  var matches=s.pieces.filter(function(x){
-  return Object.keys(ids).every(function(k){var v=val(ids[k]);return !v||x[map[k]]===v});
+  return Object.keys(ids).every(function(k){var v=val(ids[k]);return !v||(k==='eq'?eqSame(x.eq,v):x[map[k]]===v)});
  });
  if(!matches.length){stock2Cascade(prefix);return}
  var _ord2=prefix==='mv'?['eq','piece','marque','ref','magasin','empl']:['eq','piece','marque','ref','magasin'];
@@ -1495,17 +1659,17 @@ window.stock2DestList=function(){
  var dl=document.getElementById('dl_dest');if(dl)dl.innerHTML=magAll.map(function(v){return '<option value="'+esc(v)+'">'}).join('');
  var d=document.getElementById('tr_dest');if(d&&d.value===orig)d.value='';
 };
-window.stock2Type=function(v){document.querySelectorAll('.mv_entree').forEach(function(e){e.style.display=(v==='Sortie')?'none':''});var l=document.getElementById('mv_tiers_label');if(l)l.textContent=(v==='Sortie')?'Destinataire':'Fournisseur'};
+window.stock2Type=function(v){document.querySelectorAll('.mv_entree').forEach(function(e){e.style.display=(v==='Sortie')?'none':''});var l=document.getElementById('mv_tiers_label');if(l)l.textContent=(v==='Sortie')?'Destinataire':'Fournisseur';stock2Cascade('mv')};
 window.stock2Move=function(){var s=S();if(!s)return;var type=val('mv_type'),q=Number(val('mv_qte'))||0;
  if(!val('mv_piece')||!(q>0)){alert('Remplis la pièce et une quantité positive.');return}
  var dh=nowStamp();
- var p=s.pieces.find(function(x){return x.eq===val('mv_eq')&&x.piece===val('mv_piece')&&x.marque===val('mv_marque')&&x.ref===val('mv_ref')&&(type==='Sortie'||(x.magasin===val('mv_magasin')&&x.empl===val('mv_empl')))});
+ var p=s.pieces.find(function(x){return eqSame(x.eq,val('mv_eq'))&&x.piece===val('mv_piece')&&x.marque===val('mv_marque')&&x.ref===val('mv_ref')&&(type==='Sortie'||(x.magasin===val('mv_magasin')&&x.empl===val('mv_empl')))});
  if(type==='Entrée'){
-  if(p){p.qte=(Number(p.qte)||0)+q;p.unite=val('mv_unite');if(val('mv_seuil'))p.seuil=Number(val('mv_seuil'));if(val('mv_pu'))p.pu=val('mv_pu');p.dateheure=dh}
-  else s.pieces.push({dateheure:dh,eq:val('mv_eq'),piece:val('mv_piece'),marque:val('mv_marque'),ref:val('mv_ref'),qte:q,unite:val('mv_unite'),seuil:Number(val('mv_seuil'))||0,pu:val('mv_pu'),magasin:val('mv_magasin'),empl:val('mv_empl')});
+  if(p){p.qte=(Number(p.qte)||0)+q;p.unite=val('mv_unite');if(val('mv_seuil'))p.seuil=Number(val('mv_seuil'));else if(!(Number(p.seuil)>0))p.seuil=5;if(val('mv_pu'))p.pu=val('mv_pu');if(val('mv_tiers'))p.fournisseur=val('mv_tiers');p.dateheure=dh}
+  else s.pieces.push({dateheure:dh,eq:val('mv_eq'),piece:val('mv_piece'),marque:val('mv_marque'),ref:val('mv_ref'),qte:q,unite:val('mv_unite'),seuil:val('mv_seuil')===''?5:Number(val('mv_seuil')),pu:val('mv_pu'),magasin:val('mv_magasin'),empl:val('mv_empl'),fournisseur:val('mv_tiers')});
   if(val('mv_magasin')&&s.magasins.indexOf(val('mv_magasin'))<0)s.magasins.push(val('mv_magasin'));
  }else{
-  var all=s.pieces.filter(function(x){return x.eq===val('mv_eq')&&x.piece===val('mv_piece')&&x.marque===val('mv_marque')&&x.ref===val('mv_ref')});
+  var all=s.pieces.filter(function(x){return eqSame(x.eq,val('mv_eq'))&&x.piece===val('mv_piece')&&x.marque===val('mv_marque')&&x.ref===val('mv_ref')});
   var tot=all.reduce(function(a,x){return a+(Number(x.qte)||0)},0);
   if(!all.length){alert('Pièce introuvable dans le stock.');return}
   if(q>tot){alert('Quantité supérieure au stock : il reste '+tot+'.');return}
@@ -1516,7 +1680,7 @@ window.stock2Move=function(){var s=S();if(!s)return;var type=val('mv_type'),q=Nu
  query='';if(window.save)save();tab='pieces';stock2Render(true)};
 window.stock2Transfer=function(){var s=S();if(!s)return;
  var dh=nowStamp();
- var found=s.pieces.filter(function(x){return x.eq===val('tr_eq')&&x.piece===val('tr_piece')&&x.marque===val('tr_marque')&&x.ref===val('tr_ref')&&x.magasin===val('tr_origine')});
+ var found=s.pieces.filter(function(x){return eqSame(x.eq,val('tr_eq'))&&x.piece===val('tr_piece')&&x.marque===val('tr_marque')&&x.ref===val('tr_ref')&&x.magasin===val('tr_origine')});
  if(!found.length){alert("Pièce introuvable dans le magasin d'origine.");return}
  if(val('tr_dest')&&s.magasins.indexOf(val('tr_dest'))<0)s.magasins.push(val('tr_dest'));
  var tq=Number(val('tr_qte'))||0;
