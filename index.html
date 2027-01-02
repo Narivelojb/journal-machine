@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-141"><script>
+<!DOCTYPE html><html lang="fr"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="app-version" content="2027-01-02-142"><script>
 (function(){
- var V="2027-01-02-141";
+ var V="2027-01-02-142";
  try{
   if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){});
   if(window.caches)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})}).catch(function(){});
@@ -383,12 +383,12 @@ function finMoisRows(Dd,onlyKey){
    function valAt(limit){var v=null,d="";all.forEach(function(r){if(r.d<=limit&&r.vals&&r.vals[m.n]!=null&&r.vals[m.n]!==""){v=r.vals[m.n];d=r.d}});return{v:v,d:d}}
    function countAt(limit){return all.filter(function(r){return r.d<=limit&&r.vals&&r.vals[m.n]}).length}
    var prev,fin,marche,finDate;
-   if(m.unit==='j'){prev=countAt(prevEnd);fin=countAt(end);marche=(fin-prev)+" jour"+((fin-prev)>1?"s":"");finDate=k===cur?"aujourd'hui":end.split("-").reverse().join("/");}
+   if(m.unit==='j'){prev=countAt(prevEnd);fin=countAt(end);marche=(fin-prev)+" jour"+((fin-prev)>1?"s":"");finDate=k===cur?"aujourd'hui":(typeof fmt==="function"?fmt(end):end);}
    else{
     var a=valAt(prevEnd),b=valAt(end);
     if(a.v==null){var first=all.filter(function(r){return String(r.d||"").slice(0,7)===k&&r.vals&&r.vals[m.n]!=null&&r.vals[m.n]!==""})[0]; if(first)a={v:first.vals[m.n],d:first.d};}
     fin=b.v!=null?+b.v:(+m.horo||0); prev=a.v!=null?+a.v:fin;
-    finDate=k===cur?"aujourd'hui":(b.d?b.d.split("-").reverse().join("/"):end.split("-").reverse().join("/"));
+    finDate=k===cur?"aujourd'hui":(typeof fmt==="function"?fmt(b.d||end):(b.d||end));
     marche=(prev===0&&fin===0)?"—":(Math.round((fin-prev)*100)/100)+" h";
    }
    return{mois:MOIS2[mo-1]+" "+y+(k===cur?" (en cours)":""),equip:m.n,prev:prev,fin:fin,finDate:finDate,marche:marche};
@@ -638,7 +638,7 @@ function renderBox(){
   h+="<th></th></tr>";
   list.slice().reverse().forEach(function(row){
    var i=list.indexOf(row);
-   h+="<tr><td>"+esc(row.d)+"</td>";
+   h+="<tr><td>"+esc(typeof fmt==="function"?fmt(row.d):row.d)+"</td>";
    (D.mach||[]).forEach(function(m){
     var v=row.vals?row.vals[m.n]:"";
     if(m.unit==='j'){
@@ -755,7 +755,7 @@ function printHoro(k){
  (D.mach||[]).forEach(function(m){h+="<th>"+esc(m.n)+(m.unit==='j'?" (jour de marche)":" (horo, durée du jour)")+"</th>"});
  h+="</tr>";
  rows.forEach(function(row){
-  var i=all.indexOf(row);h+="<tr><td>"+esc(row.d)+"</td>";
+  var i=all.indexOf(row);h+="<tr><td>"+esc(typeof fmt==="function"?fmt(row.d):row.d)+"</td>";
   (D.mach||[]).forEach(function(m){
    var v=row.vals?row.vals[m.n]:"";
    if(m.unit==='j'){
@@ -796,12 +796,12 @@ function finMoisRows(Dd,onlyKey){
    function valAt(limit){var v=null,d="";all.forEach(function(r){if(r.d<=limit&&r.vals&&r.vals[m.n]!=null&&r.vals[m.n]!==""){v=r.vals[m.n];d=r.d}});return{v:v,d:d}}
    function countAt(limit){return all.filter(function(r){return r.d<=limit&&r.vals&&r.vals[m.n]}).length}
    var prev,fin,marche,finDate;
-   if(m.unit==='j'){prev=countAt(prevEnd);fin=countAt(end);marche=(fin-prev)+" jour"+((fin-prev)>1?"s":"");finDate=k===cur?"aujourd'hui":end.split("-").reverse().join("/");}
+   if(m.unit==='j'){prev=countAt(prevEnd);fin=countAt(end);marche=(fin-prev)+" jour"+((fin-prev)>1?"s":"");finDate=k===cur?"aujourd'hui":(typeof fmt==="function"?fmt(end):end);}
    else{
     var a=valAt(prevEnd),b=valAt(end);
     if(a.v==null){var first=all.filter(function(r){return String(r.d||"").slice(0,7)===k&&r.vals&&r.vals[m.n]!=null&&r.vals[m.n]!==""})[0]; if(first)a={v:first.vals[m.n],d:first.d};}
     fin=b.v!=null?+b.v:(+m.horo||0); prev=a.v!=null?+a.v:fin;
-    finDate=k===cur?"aujourd'hui":(b.d?b.d.split("-").reverse().join("/"):end.split("-").reverse().join("/"));
+    finDate=k===cur?"aujourd'hui":(typeof fmt==="function"?fmt(b.d||end):(b.d||end));
     marche=(prev===0&&fin===0)?"—":(Math.round((fin-prev)*100)/100)+" h";
    }
    return{mois:MOIS2[mo-1]+" "+y+(k===cur?" (en cours)":""),equip:m.n,prev:prev,fin:fin,finDate:finDate,marche:marche};
